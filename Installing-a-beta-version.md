@@ -1,4 +1,4 @@
-### ___Careful! Only use one version of the Forge Hammer at all times, so you don't run into errors that might lead to data loss.___
+ ___Careful! Only use one version of the Forge Hammer at all times, so you don't run into errors that might lead to data loss.___
 
 ******This guide is only for chromium based browsers like Edge, Chrome, Opera, Brave, Vivaldi, etc.******
 
