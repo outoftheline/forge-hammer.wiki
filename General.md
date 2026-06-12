@@ -1,9 +1,3 @@
-**Welcome to the Forge Hammer wiki!**
-This wiki can currently be edited by anyone.
-
-If you're willing to help out, please go ahead :)
-
-# General
 Forge Hammer is all about displaying ingame information in a structured way, gathering some interesting player- and guild-related data over time, and helping out with daily tasks as well as guild management.
 
 ## Data
