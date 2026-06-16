@@ -71,7 +71,8 @@ Links to websites that track data
 Change the look of the Forge Hammer
 ## Import/Export
 Save data locally and import it after a browser change/reset
-## Notifications for decayed buildings**
+## Notifications for decayed buildings
+Select if you want to get a notification at all and deselect some buildings
 ## Event Assistants
 Information and helpers for some ingame events
 ## Collect All Blocker
