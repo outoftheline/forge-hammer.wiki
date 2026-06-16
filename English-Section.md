@@ -1,4 +1,4 @@
-* [General information](https://github.com/outoftheline/forge-hammer/wiki/General)
+* [General information](https://github.com/outoftheline/forge-hammer/wiki/General) about Forge Hammer
 * [Menu](https://github.com/outoftheline/forge-hammer/wiki/Menu)
-* [Features](https://github.com/outoftheline/forge-hammer/wiki/Features)
-* [Installing a beta version](https://github.com/outoftheline/forge-hammer/wiki/Installing-a-beta-version)
+* List of all [Features](https://github.com/outoftheline/forge-hammer/wiki/Features)
+* Guide: [Installing a beta version](https://github.com/outoftheline/forge-hammer/wiki/Installing-a-beta-version)
