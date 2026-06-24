@@ -19,6 +19,6 @@ Man kann Forge Hammer und FoE Helfer nicht gleichzeitig verwenden
 - 🦊 Wenn du Windows 8 oder etwas noch älteres hast und Firefox nutzt, haben wir schlechte Neuigkeiten: Weil mozilla die Anforderungen für (neue) Erweiterungen angepasst hat, kann man Forge Hammer nicht installieren, wenn man eine Firefox Version unter 140.0 nutzt
 - 📔 Wenn du die Notizen nutzt, speichere sie dir vorher ab. Sie werden nur auf der FoE Helper Website gespeichert. Wir haben ein kleines Modul zum Speichern von Notizen und To Dos gebaut, aber es hat nicht so viel Funktionalität wie das vom Helper und bleibt auch nicht über mehrere Geräte synchronisiert
 
-## Installing Forge Hammer
-- FoE Helper muss deinstalliert oder deaktiviert sein, damit Forge Hammer funktioniert! Forge Hammer ist ein Fork vom FoE Helper (= Kopie des Codes plus Änderungen, die wir seit Version 4.3.0.0 gemacht haben)
+## Forge Hammer installieren
+- **FoE Helper muss deinstalliert oder deaktiviert sein, damit Forge Hammer funktioniert**! Forge Hammer ist ein Fork vom FoE Helper (= Kopie des Codes plus Änderungen, die wir seit Version 4.3.0.0 gemacht haben)
 - Keine Daten gehen verloren! Nutze den Daten-Export in den Einstellungen vom Helper, wenn du super sicher sein willst. Die Daten können dann bei Bedarf importiert werden.
