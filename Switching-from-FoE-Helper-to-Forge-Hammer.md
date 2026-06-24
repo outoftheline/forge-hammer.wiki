@@ -18,6 +18,7 @@ Man kann Forge Hammer und FoE Helfer nicht gleichzeitig verwenden
 - 🏗️  Wenn du die FoE Helper Webseite zum planen deiner Stadt nutzt, solltest du weiter FoE Heper verwenden. Wir überlegen, ob wir einen Offline-Stadtplaner bauen, aber das ist nicht leicht und würde lange dauern
 - 🦊 Wenn du Windows 8 oder etwas noch älteres hast und Firefox nutzt, haben wir schlechte Neuigkeiten: Weil Mozilla die Anforderungen für (neue) Erweiterungen angepasst hat, kann man Forge Hammer nicht installieren, wenn man eine Firefox Version unter 140.0 nutzt
 - 📔 Wenn du die Notizen nutzt, speichere sie dir vorher ab. Sie werden nur auf der FoE Helper Website gespeichert. Wir haben ein kleines Modul zum Speichern von Notizen und To Dos gebaut, aber es hat nicht so viel Funktionalität wie das vom Helper und bleibt auch nicht über mehrere Geräte synchronisiert
+- [Liste aller Änderungen](https://github.com/outoftheline/forge-hammer/blob/main/changelog-de.md)
 
 ## Forge Hammer installieren
 - **FoE Helper muss deinstalliert oder deaktiviert sein, damit Forge Hammer funktioniert**! Forge Hammer ist ein Fork vom FoE Helper (= Kopie des Codes plus Änderungen, die wir seit Version 4.3.0.0 gemacht haben)
