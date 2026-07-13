@@ -18,8 +18,7 @@ Track castle points you can make per day
 Lists all buildings currently in your city, settlement, QI town or outpost with some details
 ## Compare Friends with Threads
 Are you friends with everyone in a message? Quickly check here
-## <img width="36" height="35" alt="Discord Webhooks" src="https://github.com/user-attachments/assets/e8a389ea-f914-4e1b-934e-e1a0399ff290" />  [Discord Webhooks](https://github.com/outoftheline/forge-hammer/wiki/Discord-Webhooks-&-GBG-Alarms)
-
+## <img width="35" height="35" alt="DiscordIcon" src="https://github.com/user-attachments/assets/0ffd1487-16a2-4049-a3ba-f35915ae17be" />  [Discord Webhooks](https://github.com/outoftheline/forge-hammer/wiki/Discord-Webhooks-&-GBG-Alarms)
 
 Set up sending messages to your Discord server. Either create your own or create templates to use for GBG!
 ## FP Investments
