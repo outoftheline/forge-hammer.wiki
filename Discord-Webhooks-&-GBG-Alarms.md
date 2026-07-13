@@ -2,21 +2,21 @@
 ## Create a webhook in Discord to use with Forge Hammer
 Select the channel you want to get the messages sent to and click on the settings symbol:
 
-<img width="316" height="101" alt="Bildschirmfoto 2026-07-12 um 21 03 16" src="https://github.com/user-attachments/assets/7b3f08ba-71a4-4a6d-9f03-2d3d8eb75a34" />
+<img width="316" src="https://github.com/user-attachments/assets/7b3f08ba-71a4-4a6d-9f03-2d3d8eb75a34" />
 
 In the window that opens you get a menue to the left, where you select integrations and the then showing webhook menue item to the right.
-<img width="981" height="362" alt="Bildschirmfoto 2026-07-12 um 21 04 03" src="https://github.com/user-attachments/assets/02e1ffe2-4205-4f5a-812c-fafb1ac07693" />
+<img width="981" src="https://github.com/user-attachments/assets/02e1ffe2-4205-4f5a-812c-fafb1ac07693" />
 
 Then select "New Webhook", choose a name for it and copy the Webhook Url.
  
-<img width="706" height="654" alt="Bildschirmfoto 2026-07-12 um 21 06 03" src="https://github.com/user-attachments/assets/bbc0af36-9bdb-4fb6-82eb-38fe00be568a" />
+<img width="706" src="https://github.com/user-attachments/assets/bbc0af36-9bdb-4fb6-82eb-38fe00be568a" />
 
 ## Configuration in Forge Hammer
 
 In Forge of Empire select Forge Hammers menue button for Discord. If you don't see it you have to select it to be visible in the menue configuration.
 
 
-<img width="630" height="326" alt="SCR-20260712-svcd" src="https://github.com/user-attachments/assets/bb114ed4-e5ca-421e-95a1-a0b361d35b2e" />
+<img width="630" src="https://github.com/user-attachments/assets/bb114ed4-e5ca-421e-95a1-a0b361d35b2e" />
 
 In the opening window you can define a name for your hook, paste the Webhook Url, and click save.
 Now the connection is established. In this window you can also create your own templates for messages you want to send.
@@ -24,10 +24,10 @@ Now the connection is established. In this window you can also create your own t
 ## Sending messages from the GBG window
 Open the GBG map and the upcomming GBG battles popup, a soon as you select lines you will see the icon for Discord showing top right.
 
-<img width="439" height="260" alt="SCR-20260712-sxnn" src="https://github.com/user-attachments/assets/1d4a9715-30cd-4f35-88f3-e9e4ef9d25fc" />
+<img width="439" src="https://github.com/user-attachments/assets/1d4a9715-30cd-4f35-88f3-e9e4ef9d25fc" />
 
 You can use either self created templates (dark icon) or the predefied one (brown icon). AS soon as you click the message gets send to your defined Discord Channel.
 
-<img width="403" height="153" alt="SCR-20260712-szjd" src="https://github.com/user-attachments/assets/ae2257a1-b971-4c57-b378-de6ee9009078" />
+<img width="403" src="https://github.com/user-attachments/assets/ae2257a1-b971-4c57-b378-de6ee9009078" />
 
 The minutes will count down as time passes and always show the correct time until opening.
