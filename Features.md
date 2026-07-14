@@ -19,7 +19,6 @@ Lists all buildings currently in your city, settlement, QI town or outpost with 
 ## Compare Friends with Threads
 Are you friends with everyone in a message? Quickly check here
 ## <img width="35" height="35" alt="DiscordIcon" src="https://github.com/user-attachments/assets/0ffd1487-16a2-4049-a3ba-f35915ae17be" />  [Discord Webhooks](https://github.com/outoftheline/forge-hammer/wiki/Discord-Webhooks-&-GBG-Alarms)
-
 Set up sending messages to your Discord server. Either create your own or create templates to use for GBG!
 ## FP Investments
 Summary of all Forge Points currently invested in other players Great Buildings
@@ -35,7 +34,7 @@ Look for special GBs to invest in and track them here
 List of your guild members as well as some stats about their contributions
 ## GE Results
 Your guilds Expedition contributions
-## <img width="35" height="35" alt="incidents" src="https://github.com/user-attachments/assets/3b358113-e3c9-4cf8-acc1-8e8bfb342e59" /> [Incidents](https://github.com/outoftheline/forge-hammer/wiki/Incident-Locator)
+## <img width="35" height="35" alt="incidents" src="https://github.com/user-attachments/assets/109a5670-eb0b-4fdb-90cf-69f02c32fe2d" /> [Incidents](https://github.com/outoftheline/forge-hammer/wiki/Incident-Locator)
 Lists all incidents currently available and where to find them.
 ## Info Box
 Displays various actions that happen while you play, such as messages and GBG actions
