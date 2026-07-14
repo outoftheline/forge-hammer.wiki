@@ -32,8 +32,10 @@ Decide which GB to build/level by their ROI values
 Look for special GBs to invest in and track them here
 ## Guild Member Overview
 List of your guild members as well as some stats about their contributions
-## GE Results
-Your guilds Expedition contributions
+
+## <img width="35" height="35" alt="gex-icon" src="https://github.com/user-attachments/assets/edcdf8b5-022f-4193-9753-b3f4f2defa64" /> [GE Indicator & Statistics](https://github.com/outoftheline/forge-hammer/wiki/GE-Indicator-&-Statistics)
+See how many moves you have and get statistics about your guilds Expedition contributions.
+
 ## <img width="35" height="35" alt="incidents" src="https://github.com/user-attachments/assets/7335446f-f924-45a0-a8e2-053e2b207df5" /> [Incidents](https://github.com/outoftheline/forge-hammer/wiki/Incident-Locator)
 Lists all incidents currently available and where to find them.
 ## Info Box
