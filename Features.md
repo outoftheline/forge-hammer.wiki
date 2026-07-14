@@ -34,7 +34,7 @@ Look for special GBs to invest in and track them here
 List of your guild members as well as some stats about their contributions
 ## GE Results
 Your guilds Expedition contributions
-## <img width="35" height="35" alt="incidents" src="https://github.com/user-attachments/assets/109a5670-eb0b-4fdb-90cf-69f02c32fe2d" /> [Incidents](https://github.com/outoftheline/forge-hammer/wiki/Incident-Locator)
+## <img width="35" height="35" alt="incidents" src="https://github.com/user-attachments/assets/7335446f-f924-45a0-a8e2-053e2b207df5" /> [Incidents](https://github.com/outoftheline/forge-hammer/wiki/Incident-Locator)
 Lists all incidents currently available and where to find them.
 ## Info Box
 Displays various actions that happen while you play, such as messages and GBG actions
