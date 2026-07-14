@@ -35,8 +35,8 @@ Look for special GBs to invest in and track them here
 List of your guild members as well as some stats about their contributions
 ## GE Results
 Your guilds Expedition contributions
-## Incidents
-Lists all incidents currently avalaible and where to find them
+## <img width="35" height="35" alt="incidents" src="https://github.com/user-attachments/assets/3b358113-e3c9-4cf8-acc1-8e8bfb342e59" /> 
+Lists all incidents currently available and where to find them.
 ## Info Box
 Displays various actions that happen while you play, such as messages and GBG actions
 ## Market Filter
