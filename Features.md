@@ -12,8 +12,11 @@ Change the ingame music to other eras or features
 Find the best buildings for double collections
 ## Building Efficiency Rating
 All buildings in your city and inventory ranked by a customizable system
-## Castle System
+
+## <img width="35" height="35" alt="castle-icon" src="https://github.com/user-attachments/assets/78adc314-7de6-436e-bb32-9a967a3f7f06" /> [Castle System](https://github.com/outoftheline/forge-hammer/wiki/Castle-System-Tracker)
+
 Track castle points you can make per day
+
 ## City Overview
 Lists all buildings currently in your city, settlement, QI town or outpost with some details
 ## Compare Friends with Threads
