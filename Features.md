@@ -38,12 +38,15 @@ See how many moves you have and get statistics about your guilds Expedition cont
 
 ## <img width="35" height="35" alt="incidents" src="https://github.com/user-attachments/assets/7335446f-f924-45a0-a8e2-053e2b207df5" /> [Incidents](https://github.com/outoftheline/forge-hammer/wiki/Incident-Locator)
 Lists all incidents currently available and where to find them.
+
 ## Info Box
 Displays various actions that happen while you play, such as messages and GBG actions
 ## Market Filter
 See all market offers and look for deals
-## Motivate/Polish Tracker
-Creates a list of actions from other players in your city, if you choose to track that
+
+## <img width="35" height="35" alt="polivation-icon" src="https://github.com/user-attachments/assets/4d4bb278-e561-4471-a2e3-f3a8436a98fb" /> [Motivate/Polish Tracker](https://github.com/outoftheline/forge-hammer/wiki/Motivate-&-Polish-Tracker)
+Creates a list of actions from other players in your city, if you choose to track that.
+
 ## Negotiation Helper
 Pre-calculated help for negotiation games
 ## Productions
