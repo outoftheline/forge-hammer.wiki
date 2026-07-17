@@ -54,8 +54,10 @@ Creates a list of actions from other players in your city, if you choose to trac
 Pre-calculated help for negotiation games
 ## Productions
 Categorized view of all building productions
-## Profile
-Summary of the most relevant city and player stats for easy sharing
+
+## <img width="35" height="35" alt="profile-icon" src="https://github.com/user-attachments/assets/92aedbfa-eaa1-4890-ab53-8086cca527b8" />  [Profile](https://github.com/outoftheline/forge-hammer/wiki/Profile)
+
+Summary of the most relevant city and player stats for easy sharing.
 
 ## <img width="35" height="35" alt="recurring-icon" src="https://github.com/user-attachments/assets/72b03254-7847-46db-a399-19c92c4b4c8f" /> [Recurring Quests](https://github.com/outoftheline/forge-hammer/wiki/Recurring-Quests)
 Tracks if you received diamonds from a quest already.
