@@ -21,6 +21,15 @@ In Forge of Empire select Forge Hammers menue button for Discord. If you don't s
 In the opening window you can define a name for your hook, paste the Webhook Url, and click save.
 Now the connection is established. In this window you can also create your own templates for messages you want to send.
 
+<img width="575" height="320" alt="Bildschirmfoto 2026-07-18 um 07 54 26" src="https://github.com/user-attachments/assets/d688b4e3-7752-4e3b-b800-8059ad3f7720" />
+
+Here you can create your custom messages. Available placeholders are listet. ":robot:" ist the code for showing the robot emoji in discord.
+
+in the GBG list on the map, you can select nor what your custom message is and what webhook to use:
+
+
+<img width="363" height="335" alt="SCR-20260718-hoxp" src="https://github.com/user-attachments/assets/d462ddc2-ac81-4d7f-85e0-ab09a29fad1f" />
+
 ## Sending messages from the GBG window
 Open the GBG map and the upcomming GBG battles popup, a soon as you select lines you will see the icon for Discord showing top right.
 
