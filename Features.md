@@ -2,9 +2,10 @@ Most features can be accessed by a button in the [menu](https://github.com/outof
 
 ## GB Calculator
 Calculate how much you have to invest in your own Great Buildings (GBs) and spend in other players GBs
-## <img width="35" height="35" alt="alerts-icon" src="https://github.com/user-attachments/assets/d511a338-8203-4bb1-a2bd-78ea58c2409c" /> [Alerts](https://github.com/outoftheline/forge-hammer/wiki/Alerts)
 
+## <img width="35" height="35" alt="alerts-icon" src="https://github.com/user-attachments/assets/d511a338-8203-4bb1-a2bd-78ea58c2409c" /> [Alerts](https://github.com/outoftheline/forge-hammer/wiki/Alerts)
 Set up custom notifications. The module is also used for Guild Battlegrounds and the Idle Game Event
+
 ## Allies
 View all Allies you have with their boosts and where you put them in one window
 ## Background Music
@@ -15,13 +16,14 @@ Find the best buildings for double collections
 All buildings in your city and inventory ranked by a customizable system
 
 ## <img width="35" height="35" alt="castle-icon" src="https://github.com/user-attachments/assets/78adc314-7de6-436e-bb32-9a967a3f7f06" /> [Castle System](https://github.com/outoftheline/forge-hammer/wiki/Castle-System-Tracker)
-
 Track castle points you can make per day
 
 ## City Overview
-Lists all buildings currently in your city, settlement, QI town or outpost with some details
-## Compare Friends with Threads
-Are you friends with everyone in a message? Quickly check here
+Lists all buildings currently in your city, settlement, QI town or outpost with some detail
+
+## <img width="35" height="35" alt="friends-threads-icon" src="https://github.com/user-attachments/assets/08013c98-cc2d-437f-b9df-1fa753697e15" /> [Compare Friends with Threads](https://github.com/outoftheline/forge-hammer/wiki/Compare-Friends-with-Threads)
+Are you friends with everyone in a message? Quickly check here.
+
 ## <img width="35" height="35" alt="DiscordIcon" src="https://github.com/user-attachments/assets/0ffd1487-16a2-4049-a3ba-f35915ae17be" />  [Discord Webhooks](https://github.com/outoftheline/forge-hammer/wiki/Discord-Webhooks-&-GBG-Alarms)
 Set up sending messages to your Discord server. Either create your own or create templates to use for GBG!
 ## FP Investments
