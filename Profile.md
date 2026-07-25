@@ -2,7 +2,7 @@ This feature opens a window with all relevent stats. You will need to let Forge-
 
 <img width="257" height="131" alt="Bildschirmfoto 2026-07-16 um 14 23 10" src="https://github.com/user-attachments/assets/2baa31ef-e1fe-4a8d-b7fa-8addcf1503a4" />
 
-After you opened your profile page in the town hall and licked the menue item, this windows opens:
+After you opened your profile page in the town hall and clicked the menue item, this windows opens:
 
 <img width="324" height="300" alt="SCR-20260716-mvlk" src="https://github.com/user-attachments/assets/11dd4c59-a0d3-4984-9aad-1cc63f196457" />
 
