@@ -17,6 +17,7 @@ Green ist what you have to pay, if you click in that number it will get inserted
 
 
 There are also configuration windows you can use to define what to put into the investment lines and overall configuration for the calculator:
+
 <img width="294" height="331" alt="Bildschirmfoto 2026-07-29 um 12 08 34" src="https://github.com/user-attachments/assets/3449651d-1d29-41aa-bf17-586b03cefc90" /> <img width="294" height="331" alt="Bildschirmfoto 2026-07-29 um 12 08 19" src="https://github.com/user-attachments/assets/8e97e77f-644c-44b1-947a-8880702cfd53" />
 
 To the left you can select the % you want to predefine to use. If your Arc does not match one of those you will see the % your Arc ist currently providing you. Also some other visual setting and the possibility so open the calculator automatically.
@@ -40,7 +41,7 @@ You will see what to pay for the next level to take your spot. Again, clicking o
 
 If you see red numbers like in the screenshot above, the spot is not safe to take.
 
-The settings for the calculator look quite similar like the one's fpr the calculator for your own GBs. Additionally you find a littel swap icon next to the settings icon, that lets you change the view to the calculator for your own GBs.
+The settings for the calculator look quite similar like the one's for the calculator for your own GBs. Additionally you find a littel swap icon next to the settings icon, that lets you change the view to the calculator for your own GBs.
 
 
 <img width="192" height="229" alt="SCR-20260729-lnzo" src="https://github.com/user-attachments/assets/4a401c25-6996-496d-9a67-1c05ad0ac96b" />
