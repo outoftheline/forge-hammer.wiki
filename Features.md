@@ -1,6 +1,7 @@
 Most features can be accessed by a button in the [menu](https://github.com/outoftheline/forge-hammer/wiki/Menu). As most of them are situational, it is recommended to customize the menu.
 
-## GB Calculator
+## <img width="35" height="35" alt="calc-icon" src="https://github.com/user-attachments/assets/6924862f-8862-4d80-bd47-4acf8b6bed39" /> [GB Calculator(s)](https://github.com/outoftheline/forge-hammer/wiki/GB-Calculator(s))
+
 Calculate how much you have to invest in your own Great Buildings (GBs) and spend in other players GBs
 
 ## <img width="35" height="35" alt="alerts-icon" src="https://github.com/user-attachments/assets/d511a338-8203-4bb1-a2bd-78ea58c2409c" /> [Alerts](https://github.com/outoftheline/forge-hammer/wiki/Alerts)
