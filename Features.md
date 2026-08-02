@@ -10,8 +10,9 @@ Set up custom notifications. The module is also used for Guild Battlegrounds and
 ## <img width="35" height="35" alt="allies-icon" src="https://github.com/user-attachments/assets/954a4969-11b2-4085-ae69-b3ec31f3dd7b" /> [Allies](https://github.com/outoftheline/forge-hammer/wiki/Allies)
 View all Allies you have with their boosts, where you put them and free allies slots in one window.
 
-## Background Music
+## <img width="35" height="35" alt="music-icon" src="https://github.com/user-attachments/assets/b3fa0076-f126-48e8-addc-1ec4fb8cadc6" />  [Background Music](https://github.com/outoftheline/forge-hammer/wiki/Background-Music)
 Change the ingame music to other eras or features
+
 ## Blue Galaxy Helper
 Find the best buildings for double collections
 ## Building Efficiency Rating
