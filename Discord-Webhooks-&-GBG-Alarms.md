@@ -1,4 +1,3 @@
-# How to setup Discord Webhooks & GBG Alarms
 ## Create a webhook in Discord to use with Forge Hammer
 Select the channel you want to get the messages sent to and click on the settings icon:
 
@@ -22,19 +21,20 @@ In Forge of Empires select Forge Hammers menu button for Discord: If you don't s
 In the Discord window you define a name for your hook, paste the Webhook Url, and click save.
 Now the connection is established. In this window you can also create your own templates for messages you want to send.
 
-<img alt="Bildschirmfoto 2026-07-18 um 07 54 26" src="https://github.com/user-attachments/assets/d688b4e3-7752-4e3b-b800-8059ad3f7720" />
+<img src="https://github.com/user-attachments/assets/d688b4e3-7752-4e3b-b800-8059ad3f7720" />
 
-Here you can create your custom messages. Available placeholders are listed. ":robot:" ist the code for showing the robot emoji in discord.
-There are also further customizations that Discord provides:
+### Customizing your messages 
+Available placeholders for GBG are listed in the description. `:robot:` is the code for the emoji in Discord.
 
-You can use some [Markdown](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline).
+There are further customizations that Discord provides:
 
-Pinging custom groups or users can be achieved by their ID. To be able to see IDs, enable **developer mode** in your Discord settings.
-- User ping syntax: `<@303034383893938393>`
-- Group ping syntax: `<@&3434373535323434323>`
+- You can use some [Markdown](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline) for simple text changes
+- Pinging custom groups or users can be achieved by their ID. To be able to see IDs, enable **developer mode** in your Discord settings. User ping syntax: `<@303034383893938393>`. Group ping syntax: `<@&3434373535323434323>`
 - [For timestamp syntax look here](https://discordtimestamp.org/)
 
-In the GBG list on the map, you can select nor what your custom message is and what webhook to use:
+## Make the Webhook messages available for GBG
+
+In the GBG list, you can select what your custom message is and what webhook to use:
 
 <img src="https://github.com/user-attachments/assets/d462ddc2-ac81-4d7f-85e0-ab09a29fad1f" />
 
