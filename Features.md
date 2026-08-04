@@ -15,7 +15,8 @@ Change the ingame music to other eras or features
 
 ## Blue Galaxy Helper
 Find the best buildings for double collections
-## Building Efficiency Rating
+
+## <img width="35" height="35" alt="buildings-icon" src="https://github.com/user-attachments/assets/1b3b8379-fe29-4fda-8f8a-257dcaeac0cc" /> Building Efficiency Rating
 All buildings in your city and inventory ranked by a customizable system
 
 ## <img width="35" height="35" alt="castle-icon" src="https://github.com/user-attachments/assets/78adc314-7de6-436e-bb32-9a967a3f7f06" /> [Castle System](https://github.com/outoftheline/forge-hammer/wiki/Castle-System-Tracker)
