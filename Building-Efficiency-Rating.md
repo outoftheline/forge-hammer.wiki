@@ -39,6 +39,9 @@ You can also add buildings to your list, you do not own, by selecting them in th
 
 <img width="1128" height="234" alt="Bildschirmfoto 2026-08-04 um 16 16 15" src="https://github.com/user-attachments/assets/520b780a-e747-4b42-8e2b-257c152d203d" />
 
+Value by Tile will show the value of the qualities of the buildings by tile rather than the total.
+
+
 ## Evaluation Method
 
 The efficiency score is calculated by comparing each building's actual output against your expected daily value per tile.
