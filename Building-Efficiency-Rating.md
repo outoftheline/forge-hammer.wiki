@@ -1,8 +1,8 @@
-Here you can view all the buildings in your city, all in your inventory, and even additional buildigns you don't have (yet). They are ranked by a ranking system you can customize yourself for your ambitions and needs.
+Here you can view all the buildings in your city, all in your inventory, and even additional buildigns you don't have (yet). They are ranked by a ranking system you can customise yourself for your ambitions and needs. 
 
 ## The Buildings List
 
-this is what you will see after clicking the menue icon for the building efficiency rating. There is a menue on top that will let you customise the view to your liking, when you hoover with your mouse over a building you will see detailed information about it.
+This is what you will see after clicking the menue icon for the building efficiency rating. There is a menue on top that will let you customise the view to your liking, when you hoover with your mouse over a building you will see detailed information about it. To the right you will find the Settings button, that will open the window for the customising of the ranking.
 
 <img width="1124" height="210" alt="Bildschirmfoto 2026-08-04 um 11 54 59" src="https://github.com/user-attachments/assets/33a7215e-3d1a-45ec-b9b3-a986b3c66b30" />
 
@@ -38,3 +38,16 @@ You can also add buildings to your list, you do not own, by selecting them in th
 <img width="1128" height="191" alt="SCR-20260804-oifg" src="https://github.com/user-attachments/assets/f75c23d1-68c2-4a5a-a5b1-ec47af7c6561" />
 
 <img width="1128" height="234" alt="Bildschirmfoto 2026-08-04 um 16 16 15" src="https://github.com/user-attachments/assets/520b780a-e747-4b42-8e2b-257c152d203d" />
+
+## Evaluation Method
+
+The efficiency score is calculated by comparing each building's actual output against your expected daily value per tile.
+
+Score = (Output ÷ Expected value) ÷ (Tiles + 1 where road is required) × 100
+(e.g., 20 FP ÷ 10 FP expected ÷ 2 tiles = 1 × 100 = Score: 100)
+
+Select how much each of your buildings should ideally produce per tile. The balance between all selected values is important for the final rating: Use higher ones for things you do not care about as much and lower values if you want to put higher emphasis on particular resources/boosts. If you have more than one of the same building, only the highest era will be evaluated.
+For chain buildings the whole chain is treated as one single building. For sets we assume that all parts are fully connected.
+
+<img width="422" height="1241" alt="SCR-20260804-pclc" src="https://github.com/user-attachments/assets/bfb42301-26c5-4364-a98b-bf6068670ef2" />
+
