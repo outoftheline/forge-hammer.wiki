@@ -2,7 +2,7 @@ Here you can view all the buildings in your city, all in your inventory, and eve
 
 ## The Buildings List
 
-This is what you will see after clicking the menue icon for the building efficiency rating. There is a menue on top that will let you customise the view to your liking, when you hoover with your mouse over a building you will see detailed information about it. To the right you will find the Settings button, that will open the window for the customising of the ranking.
+This is what you will see after clicking the menue icon for the building efficiency rating. There is a menue on top that will let you customise the view to your liking, when you hoover with your mouse over a building you will see detailed information about it. To the right you will find the [Settings Button](https://github.com/outoftheline/forge-hammer/wiki/Building-Efficiency-Rating#evaluation-method), that will open the window for the customising of the ranking.
 
 <img width="1124" height="210" alt="Bildschirmfoto 2026-08-04 um 11 54 59" src="https://github.com/user-attachments/assets/33a7215e-3d1a-45ec-b9b3-a986b3c66b30" />
 
