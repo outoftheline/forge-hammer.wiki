@@ -17,7 +17,7 @@ Selecting the Ally Icon includes the ally boosts in the rating of the building:
 
 <img width="1125" height="231" alt="SCR-20260804-kuiz" src="https://github.com/user-attachments/assets/474456f7-c3e8-4cef-b92a-33a7a11ba1b5" />
 
-Selecting the box will show you the buildings in your inventory, that are not guilt in the city. With this you get a litte additional menue where you can choose a minimum scoremfor the buildings and if you want include ascended/limited buildings:
+Selecting the box will show you the buildings in your inventory, that are not already built in the city. With this you get a litte additional menue where you can choose a minimum scoremfor the buildings and if you want include ascended/limited buildings:
 
 <img width="1128" height="229" alt="SCR-20260804-kvez" src="https://github.com/user-attachments/assets/a6a978ed-bef9-474c-959b-a740de5993fd" />
 
@@ -25,7 +25,7 @@ Selecting the GB icon will include the GB's in the list:
 
 <img width="1125" height="231" alt="SCR-20260804-kwia" src="https://github.com/user-attachments/assets/f75e369c-e699-45b9-93a4-0cadd562d012" />
 
-Search will highlight all buildings that match the word in the search field, if you click a row, you will select that line and the name of the building will turn orange:
+Search will highlight all buildings that match the word in the search field. If you click a row, you will select that line and the name of the building will turn orange:
 
 <img width="1128" height="213" alt="SCR-20260804-ocsm" src="https://github.com/user-attachments/assets/978806aa-e6ef-4a8f-8fd8-a4889b6a66db" />
 
