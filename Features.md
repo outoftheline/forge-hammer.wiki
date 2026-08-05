@@ -30,7 +30,8 @@ Are you friends with everyone in a message? Quickly check here.
 
 ## <img width="35" height="35" alt="DiscordIcon" src="https://github.com/user-attachments/assets/0ffd1487-16a2-4049-a3ba-f35915ae17be" />  [Discord Webhooks](https://github.com/outoftheline/forge-hammer/wiki/Discord-Webhooks-&-GBG-Alarms)
 Set up sending messages to your Discord server. Either create your own or create templates to use for GBG!
-## FP Investments
+
+## <img width="35" height="35" alt="FP-Invest-icons" src="https://github.com/user-attachments/assets/183f0700-f6b7-4ebd-8883-d1e261b97e7c" /> [FP Investments](https://github.com/outoftheline/forge-hammer/wiki/FP-Investments)
 Summary of all Forge Points currently invested in other players Great Buildings
 ## FP Collector
 Any Forge Points you gain on top of your city collection
