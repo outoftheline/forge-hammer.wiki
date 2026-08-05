@@ -1,32 +1,24 @@
-Here you can view all the buildings in your city, all in your inventory, and even additional buildigns you don't have (yet). They are ranked by a ranking system you can customise yourself for your ambitions and needs. You get to this by clicking the [Settings Button](https://github.com/outoftheline/forge-hammer/wiki/Building-Efficiency-Rating#evaluation-method) top right.
+Here you can view all the buildings in your city, all in your inventory, and even additional buildings you don't own (yet). They are ranked by a ranking system you can customise yourself for your ambitions and needs. You get to this by clicking the [Settings Button](https://github.com/outoftheline/forge-hammer/wiki/Building-Efficiency-Rating#evaluation-method) top right.
 
 ## The Buildings List
 
-This is what you will see after clicking the menue icon for the building efficiency rating. There is a menue on top that will let you customise the view to your liking, when you hoover with your mouse over a building you will see detailed information about it. 
-<img width="1124" height="210" alt="Bildschirmfoto 2026-08-04 um 11 54 59" src="https://github.com/user-attachments/assets/33a7215e-3d1a-45ec-b9b3-a986b3c66b30" />
+This is what you will see after clicking the menue icon for the building efficiency rating <img width="25" height="25" alt="buildings-icon" src="https://github.com/user-attachments/assets/31b4d007-8a94-494d-a84e-5e32f57c155e" />. There is a menue on top that will let you customise the view to your liking:
+* **Value/Tile**: Toggles if you see the Boosts as a value by tile or total
+* **Search Field**: lets you search for buildings, the matching names will change the font color to white.
+* **Only Highlights** will show only your highlighted lines (highlight by clicking on a line, the name of the building will change the color to orange)  and those found in the search in the list.
+* **GBs** <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 06 27" src="https://github.com/user-attachments/assets/b36a987f-3789-4358-9180-7207f67b3f37" />: Will Include GBs in the List.
+* **Inventory** <img width="31" height="25" alt="Bildschirmfoto 2026-08-05 um 08 06 45" src="https://github.com/user-attachments/assets/5c6d9275-3d2c-4edc-bb8d-74b5b0bd9f39" />: Tick this to include the buildings in the inventory. When you tick this, you also get a field to set a Minimum Score for thos eitems and to include the ascrended buildings <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 07 02" src="https://github.com/user-attachments/assets/c952cb87-ba32-4d13-a12f-21c0b940cf76" />
+. The score for the Buidlings in the Inventory will have the font color orange, and the Name written in italic.
+* **Allies** <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 07 32" src="https://github.com/user-attachments/assets/d8274f96-f898-473a-8e4a-d48fdb0d098c" />: Will include the boosts of the ally sitting in the building in the values.
 
-<img width="514" height="379" alt="Bildschirmfoto 2026-08-04 um 16 22 30" src="https://github.com/user-attachments/assets/0058b0e8-c6b2-4edf-b3a9-ddcd18e3fd16" />
+
+<img width="1132" height="463" alt="SCR-20260805-homd" src="https://github.com/user-attachments/assets/ef6d37ac-5520-4e1e-b07e-b6cb98906c62" />
+
+When you hoover with your mouse over a building you will see detailed information about it.  
+
+<img width="514" height="379" alt="Bildschirmfoto 2026-08-04 um 16 22 30" src="https://github.com/user-attachments/assets/ca39b9a4-50b5-4413-b293-ca50f14e98d1" />
 
 
-You will see the items produced by a building by selecting this box:
-
-<img width="1125" height="214" alt="SCR-20260804-kuan" src="https://github.com/user-attachments/assets/144d8760-8304-4dc9-8487-5c25546610a6" />
-
-Selecting the Ally Icon includes the ally boosts in the rating of the building:
-
-<img width="1125" height="231" alt="SCR-20260804-kuiz" src="https://github.com/user-attachments/assets/474456f7-c3e8-4cef-b92a-33a7a11ba1b5" />
-
-Selecting the box will show you the buildings in your inventory, that are not already built in the city. With this you get a litte additional menue where you can choose a minimum scoremfor the buildings and if you want include ascended/limited buildings:
-
-<img width="1128" height="229" alt="SCR-20260804-kvez" src="https://github.com/user-attachments/assets/a6a978ed-bef9-474c-959b-a740de5993fd" />
-
-Selecting the GB icon will include the GB's in the list: 
-
-<img width="1125" height="231" alt="SCR-20260804-kwia" src="https://github.com/user-attachments/assets/f75e369c-e699-45b9-93a4-0cadd562d012" />
-
-Search will highlight all buildings that match the word in the search field. If you click a row, you will select that line and the name of the building will turn orange:
-
-<img width="1128" height="213" alt="SCR-20260804-ocsm" src="https://github.com/user-attachments/assets/978806aa-e6ef-4a8f-8fd8-a4889b6a66db" />
 
 Now you can select "only highlights" to view just the buildings you selected:
 
