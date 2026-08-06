@@ -1,6 +1,6 @@
-Here you can view all the buildings in your city, in your inventory, and even additional buildings you don't own (yet). They are ranked by a ranking system you can customise yourself for your ambitions and needs. You open this by clicking the [Settings Button](https://github.com/outoftheline/forge-hammer/wiki/Building-Efficiency-Rating#evaluation-method) <img width="53" height="23" alt="Bildschirmfoto 2026-08-05 um 14 13 04" src="https://github.com/user-attachments/assets/dc6feebe-6cd2-456a-9d46-5cdb917047a6" /> top right.
+Here you can view all the buildings in your city, in your inventory, and even additional buildings you don't own (yet). They are ranked by a ranking system you can customise yourself for your ambitions and needs. You open this by clicking the [Settings Button](https://github.com/outoftheline/forge-hammer/wiki/Building-Efficiency-Rating#evaluation-method) <img width="53" height="23" src="https://github.com/user-attachments/assets/dc6feebe-6cd2-456a-9d46-5cdb917047a6" /> top right.
 
-This button <img width="22" height="21" alt="Bildschirmfoto 2026-08-05 um 14 13 13" src="https://github.com/user-attachments/assets/3fd35ede-22c4-4972-9008-59e67798158b" /> will free the box from inside the browser and you can position it anywhere on your screen.
+This button <img width="22" height="21" src="https://github.com/user-attachments/assets/3fd35ede-22c4-4972-9008-59e67798158b" /> will free the box from inside the browser and you can position it anywhere on your screen.
 
 You can export the buildings list you view here: 
 
@@ -22,24 +22,24 @@ You open the list by clicking the menue icon for the building efficiency rating 
 You can sort the list by any column by clicking on it.
 
 
-<img width="1132" height="463" alt="SCR-20260805-homd" src="https://github.com/user-attachments/assets/ef6d37ac-5520-4e1e-b07e-b6cb98906c62" />
+<img src="https://github.com/user-attachments/assets/ef6d37ac-5520-4e1e-b07e-b6cb98906c62" />
 
 When you hoover with your mouse over a building you will see detailed information about it.  
 
-<img width="514" height="379" alt="Bildschirmfoto 2026-08-04 um 16 22 30" src="https://github.com/user-attachments/assets/ca39b9a4-50b5-4413-b293-ca50f14e98d1" />
+<img src="https://github.com/user-attachments/assets/ca39b9a4-50b5-4413-b293-ca50f14e98d1" />
  
 
 * You can also add buildings to your list, you do not own, by selecting them in the list of all buildings, tht will open when you click the **Add Building** Button:
 
-<img width="1128" height="191" alt="SCR-20260804-oifg" src="https://github.com/user-attachments/assets/f75c23d1-68c2-4a5a-a5b1-ec47af7c6561" />
+<img src="https://github.com/user-attachments/assets/f75c23d1-68c2-4a5a-a5b1-ec47af7c6561" />
 
-<img width="1128" height="234" alt="Bildschirmfoto 2026-08-04 um 16 16 15" src="https://github.com/user-attachments/assets/520b780a-e747-4b42-8e2b-257c152d203d" />
+<img src="https://github.com/user-attachments/assets/520b780a-e747-4b42-8e2b-257c152d203d" />
 
 * The **Score Modifier** lets you adjust a calculated score for a building:
 
-<img width="408" height="202" alt="SCR-20260805-iqtc" src="https://github.com/user-attachments/assets/94c0be45-ab7e-4352-8fb5-3d96dc8542a2" />
+<img src="https://github.com/user-attachments/assets/94c0be45-ab7e-4352-8fb5-3d96dc8542a2" />
 
-<img width="404" height="204" alt="SCR-20260805-iret" src="https://github.com/user-attachments/assets/6ac68ca3-6dcf-44d2-a552-81bebacb13c1" />
+<img src="https://github.com/user-attachments/assets/6ac68ca3-6dcf-44d2-a552-81bebacb13c1" />
 
 
 ## Evaluation Method
@@ -49,8 +49,11 @@ The efficiency score is calculated by comparing each building's actual output ag
 Score = (Output ÷ Expected value) ÷ (Tiles + 1 where road is required) × 100
 (e.g., 20 FP ÷ 10 FP expected ÷ 2 tiles = 1 × 100 = Score: 100)
 
-Select how much each of your buildings should ideally produce per tile. The balance between all selected values is important for the final rating: Use higher ones for things you do not care about as much and lower values if you want to put higher emphasis on particular resources/boosts. If you have more than one of the same building, only the highest era will be evaluated.
-For chain buildings the whole chain is treated as one single building. For sets we assume that all parts are fully connected.
+You will want to ask yourself two questions:
+- *Is this important to me?* If **no**, do not evaluate it: Either uncheck it or put a `0` if you want to see it in the rating table for reference
+- *What is a good enough per-tile output?* You will see the per-tile value of the best buildings in your city when you hover the input field to get a feeling of the values. If you care a lot about Forge Points, a good enough value would be lower than the best buildings, because you'll want to collect many. You can always switch back to the rating table, activate the value/tile view, sort the table by the column you want to find a good value for and choose a number of a good building as your baseline.
 
-<img width="422" height="1241" alt="SCR-20260804-pclc" src="https://github.com/user-attachments/assets/bfb42301-26c5-4364-a98b-bf6068670ef2" />
+<img src="https://github.com/user-attachments/assets/bfb42301-26c5-4364-a98b-bf6068670ef2" />
 
+If you have more than one of the same building, only the highest era will be evaluated.
+For chain buildings the whole chain is treated as one single building. For sets it is assumed that all parts are fully connected.
