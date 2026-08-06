@@ -42,3 +42,19 @@ At the bottom of the list a timestamp shows when the investments list was last r
 ### View for investments in your GBs
 
 <img width="1023" height="359" alt="SCR-20260805-pndn" src="https://github.com/user-attachments/assets/5a5e9b06-edc9-4b76-b2a7-835884fbcf35" />
+
+**Table Details**
+
+* **Great Building**: Shows a list of all your Great Buildings. Click the chevron to expand an entry and view the list of contributors.
+* **Level**: Shows the current level of the Great Building.
+* **Progress**: Shows the number of Forge Points already contributed and the total number required to reach the next level.
+* **FP Added** by Contributors: Shows how many Forge Points have been contributed by other players.
+* **My FP**: Shows how many Forge Points you have contributed yourself.
+* **Donators**: Shows how many players have contributed Forge Points to the Great Building.
+
+### Settings
+
+<img width="178" height="229" alt="Bildschirmfoto 2026-08-05 um 17 40 33" src="https://github.com/user-attachments/assets/d9c90db7-a539-42fe-a42b-17e1382d869a" />
+
+Here You can select which columns to display in the Investment Summary of other BGs. **Calculate only safe profit/loss** includes only locked positions in the calculation. **Open window automatically** opens the module together with “Current contributions to Great Buildings” in townhall.
+
