@@ -1,15 +1,18 @@
-There are two different calculators, but they are merged into on window, that changes depending which GB you are opening. 
+There are two different calculators, but they are merged into one window, that changes depending which GB you are opening. 
 
 ## Calculator for your own GB
 
-If you open one of your GBs the calculator should open automatically, if not, just click on the menue item for it.
+When you open one of your GBs the calculator should open automatically, if not, just click on the menue item for it.
 <img width="35" height="35" alt="calc-icon" src="https://github.com/user-attachments/assets/c32e1949-a050-4a6e-a2c4-d473b0471412" />
-You will then see the calculator and the opened GB:
+You will then see the calculator:
 
+<img width="223" height="276" alt="Bildschirmfoto 2026-08-07 um 15 57 39" src="https://github.com/user-attachments/assets/73781a7c-ccfa-468e-b316-e1026d8960ed" />
+<img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 56 49" src="https://github.com/user-attachments/assets/5eaefb1d-bdd2-4d14-9de9-90549b46afd9" />
+<img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 57 10" src="https://github.com/user-attachments/assets/3245083e-8297-4cca-a2ff-5ab76d1a73fa" />
 
-<img width="924" height="466" alt="SCR-20260727-pcsa" src="https://github.com/user-attachments/assets/c8ff7960-101c-4bc1-90cf-ee02e5bdd3ea" />
+You can select the detail of the information you see in the settings.
 
-Under your name you see the % you want to use for calculating your own FP portion. You can also do individual one's for each level when you enter a number in the blank Arc field to the right. In the blank Ext field you can enter external (sniper) amounts to balance what you need to invesgt youself and how that influences the other values...
+Under your GB you see the % you want to use for calculating your own FP portion. You can also do individual one's for each level when you enter a number in the blank Arc field to the right. In the blank Ext field you can enter external (sniper) amounts to balance what you need to invesgt youself and how that influences the other values...
 Green ist what you have to pay, if you click in that number it will get inserted in the FP entry field of the GB automatically.If you are done with inserting enough FP to share the investment line in the GP chat of your choice the Calulator will show a button you can use for this, the note button will save the info of the current GP and let you do more GBs to then make just one entry with multiple GBs.
 
 
