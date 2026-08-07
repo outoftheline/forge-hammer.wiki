@@ -2,7 +2,7 @@ There are two different calculators, but they are merged into one window, that c
 
 ## Calculator for your own GB
 
-When you open one of your GBs the calculator should open automatically, if not, just click on the menue item for it.
+When you open one of your GBs, the calculator should open automatically, if not, just click on the menue item for it.
 <img width="35" height="35" alt="calc-icon" src="https://github.com/user-attachments/assets/c32e1949-a050-4a6e-a2c4-d473b0471412" />
 You will then see the calculator:
 
