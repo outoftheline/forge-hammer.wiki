@@ -6,30 +6,43 @@ When you open one of your GBs, the calculator should open automatically, if not,
 <img width="35" height="35" alt="calc-icon" src="https://github.com/user-attachments/assets/c32e1949-a050-4a6e-a2c4-d473b0471412" />
 You will then see the calculator:
 
-<img width="223" height="276" alt="Bildschirmfoto 2026-08-07 um 15 57 39" src="https://github.com/user-attachments/assets/73781a7c-ccfa-468e-b316-e1026d8960ed" />
+<p align="center"><img width="223" height="276" alt="Bildschirmfoto 2026-08-07 um 15 57 39" src="https://github.com/user-attachments/assets/73781a7c-ccfa-468e-b316-e1026d8960ed" />
 <img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 56 49" src="https://github.com/user-attachments/assets/5eaefb1d-bdd2-4d14-9de9-90549b46afd9" />
-<img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 57 10" src="https://github.com/user-attachments/assets/3245083e-8297-4cca-a2ff-5ab76d1a73fa" />
+<img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 57 10" src="https://github.com/user-attachments/assets/3245083e-8297-4cca-a2ff-5ab76d1a73fa" /></p>
 
-You can select the detail of the information you see in the settings.
+<p align="center">You can select the details of the information you see in the table in the settings.</p>
 
-Under your GB you see the % you want to use for calculating your own FP portion. You can also do individual one's for each level when you enter a number in the blank Arc field to the right. In the blank Ext field you can enter external (sniper) amounts to balance what you need to invesgt youself and how that influences the other values...
-Green ist what you have to pay, if you click in that number it will get inserted in the FP entry field of the GB automatically.If you are done with inserting enough FP to share the investment line in the GP chat of your choice the Calulator will show a button you can use for this, the note button will save the info of the current GP and let you do more GBs to then make just one entry with multiple GBs.
+### Header
+* **Building**
+* **Owner information**: Displays your avatar, including a link to the player's profile on [[foe.scoredb.io](https://foe.scoredb.io/)](https://foe.scoredb.io/).
+* **Current & target level**: Shows the building's current and target level. Use the arrow controls to preview future levels.
+* **Reward percentage buttons**: Use these buttons to switch between the available reward percentage settings.
 
+### Table
 
-<img width="292" height="329" alt="SCR-20260729-kwqx" src="https://github.com/user-attachments/assets/bfc3b1f1-a45c-4ae2-a06d-77aaeb16880a" />
+* **Sequence:** Shows the order in which contributions was made.
+* **FPs:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 03 58" src="https://github.com/user-attachments/assets/931ff92d-c0ca-4131-b728-b28144a92ba1" /> Number of Forge Points required for the contribution.You see both your FPs you have to contribute (green) for the next levels and the amount of FPs the others have to contribute (yellow). If you double click on the number you have to contribute, it will get entered in the FP input field of the GB automatically.
+* **Done:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 08" src="https://github.com/user-attachments/assets/52bdfc58-744b-44e9-8589-cee9070fd6ee" /> Amount of Forge Points already contributed. Numbers in brackets show FP that either are too much (green) or not enough (red) for the expected amount of the Arc%.
+* **Blueprints:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 14 40" src="https://github.com/user-attachments/assets/9a052c10-4056-477f-868d-62eb2d5ed94c" /> Number of blueprints received for the contribution, based on the current Arc bonus.
+* **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" /> Number of medals received for the contribution, based on the current Arc bonus.
+* **Ext:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 25" src="https://github.com/user-attachments/assets/d566aa47-3c23-4647-b6fb-d843ebc7bbc4" /> Detects positions filled by external contributors and adjusts the sequence accordingly. Can also be filled with a value of your choice
+* **Arc:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 36" src="https://github.com/user-attachments/assets/2bc0c991-a38b-4b42-8d8a-0cc943471309" /> Arc bonus percentage used for each position. The value can be edited individually.
 
+### Footer
 
-There are also configuration windows you can use to define what to put into the investment lines and overall configuration for the calculator:
+* **Existing Payments – Secure:** Existing contributions from other players are assigned to the appropriate positions and secured automatically. This is the default setting.
+* **Existing Payments – Trust:** Assumes that existing contributors will not overtake each other or be overtaken by new contributors. Use this option with caution.
+* **Others FP:** Total number of Forge Points that still need to be contributed by other players.
+* **Own FP:** Total number of Forge Points the building owner needs to contribute.
+* **Total FP:** Total Forge Points required to reach the selected level, including both owner and supporter contributions.
+* **Copy:** Allows you to copy contribution values and info to the clipboard for easy sharing in chat. You can select what and how to share it in the settings.
 
-<img width="294" height="331" alt="Bildschirmfoto 2026-07-29 um 12 08 34" src="https://github.com/user-attachments/assets/3449651d-1d29-41aa-bf17-586b03cefc90" /> <img width="294" height="331" alt="Bildschirmfoto 2026-07-29 um 12 08 19" src="https://github.com/user-attachments/assets/8e97e77f-644c-44b1-947a-8880702cfd53" />
+<p align="center"><img width="294" height="331" alt="Bildschirmfoto 2026-07-29 um 12 08 19" src="https://github.com/user-attachments/assets/8e97e77f-644c-44b1-947a-8880702cfd53" /></p>
 
-To the left you can select the % you want to predefine to use. If your Arc does not match one of those you will see the % your Arc ist currently providing you. Also some other visual setting and the possibility so open the calculator automatically.
+* **Note:** "Remembers" the info for the GB, you can proceed to another of your GBs and enter all required FP there. **Copy** will then copy the info for all noted GBs.
+* **Power Leveling** This feature will show you all values for a sequence of levels for powerleveling.
 
-To the left you see the configration for the text you will share in the GB chats. The places will change automatically, but the other info you can set overall. Also nicknames for buildings and your name. 
-
-There is a special feature, that will let you get all values for more than one level for powerleveling.
-
-<img width="925" height="466" alt="SCR-20260727-pdrv" src="https://github.com/user-attachments/assets/643a3779-29f9-4f87-88e9-39d8a4f6ce11" />
+<p align="center"><img width="925" height="466" alt="SCR-20260727-pdrv" src="https://github.com/user-attachments/assets/643a3779-29f9-4f87-88e9-39d8a4f6ce11" /></p>
 
 ## Calculator for GBs of other players
 
