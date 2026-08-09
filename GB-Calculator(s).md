@@ -10,7 +10,7 @@ You will then see the calculator:
 <img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 56 49" src="https://github.com/user-attachments/assets/5eaefb1d-bdd2-4d14-9de9-90549b46afd9" />
 <img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 57 10" src="https://github.com/user-attachments/assets/3245083e-8297-4cca-a2ff-5ab76d1a73fa" /></p>
 
-<p align="center">You can select the details of the information you see in the table in the settings.</p>
+<p align="center">You can select the details of the information you want to see in the table in the settings.</p>
 
 ### Header
 * **Building**
