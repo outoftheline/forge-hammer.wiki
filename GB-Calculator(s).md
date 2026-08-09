@@ -14,7 +14,7 @@ You will then see the calculator:
 
 ### Header
 * **Building**
-* **Owner information**: Displays your avatar, including a link to the player's profile on [[foe.scoredb.io](https://foe.scoredb.io/)](https://foe.scoredb.io/).
+* **Owner information**: Displays your avatar, including a link to the player's profile on [foe.scoredb.io](https://foe.scoredb.io/).
 * **Current & target level**: Shows the building's current and target level. Use the arrow controls to preview future levels.
 * **Reward percentage buttons**: Use these buttons to switch between the available reward percentage settings.
 
