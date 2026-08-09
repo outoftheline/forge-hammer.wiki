@@ -8,7 +8,7 @@ You have two options:
 * Use a git manager: just start the software, fetch and pull latest changes
 
 ## a) Download
-- Download this zip file: https://github.com/outoftheline/forge-hammer/archive/refs/heads/develop.zip
+- Download this zip file: https://github.com/outoftheline/forge-hammer/archive/refs/heads/main.zip
 - Unzip it 
 
 ## b) Git manager 
