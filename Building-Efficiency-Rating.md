@@ -15,7 +15,11 @@ You open the list by clicking the menue icon for the building efficiency rating 
 * **Only Highlights** will show only your highlighted lines (highlight by clicking on a line, the name of the building will change the color to orange) and those found with search in the list.
 * **GBs** <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 06 27" src="https://github.com/user-attachments/assets/b36a987f-3789-4358-9180-7207f67b3f37" />: Will Include GBs in the List.
 * **Inventory** <img width="31" height="25" alt="Bildschirmfoto 2026-08-05 um 08 06 45" src="https://github.com/user-attachments/assets/5c6d9275-3d2c-4edc-bb8d-74b5b0bd9f39" />: Tick this to include the buildings that are in the inventory only. When you tick this, you also get a field to set a **Minimum Score** for those items and to include the ascended/limited buildings <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 07 02" src="https://github.com/user-attachments/assets/c952cb87-ba32-4d13-a12f-21c0b940cf76" />
-. The score for the buildings in the inventory will have the font color orange, and the Name written in italic. There is also a column with the inventory symbol on top, that will have a little checkmark, if you have more of it in the inventory. Hoovering over it will show you which items you have.
+. The score for the buildings in the inventory will have the font color orange, and the Name written in italic. There is also a column with the inventory symbol on top, that will have a little checkmark, if you have more of it in the inventory. Hoovering over it will show you which items you own to build this building.
+
+<img width="1282" height="579" alt="Bildschirmfoto 2026-08-09 um 12 50 47" src="https://github.com/user-attachments/assets/9ed17925-2852-485d-ae34-da211366ba50" />
+
+
 * **Allies** <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 07 32" src="https://github.com/user-attachments/assets/d8274f96-f898-473a-8e4a-d48fdb0d098c" />: Will include the boosts of the ally sitting in the building in the values.
 * **Size** lets you enter a number and the list will only show buildings that need that number of tiles.
 
