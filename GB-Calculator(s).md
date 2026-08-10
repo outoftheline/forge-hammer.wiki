@@ -83,7 +83,29 @@ You can select the details of the information you want to see in the table in th
 <p align="center">
 <img width="224" height="236" alt="Bildschirmfoto 2026-08-10 um 19 33 01" src="https://github.com/user-attachments/assets/8974b16f-b5e5-402c-a959-d763146c6562" />
 <img width="218" height="236" alt="SCR-20260810-pmmx" src="https://github.com/user-attachments/assets/64828c36-9770-4924-989c-d931c9380369" /></p>
-The setting for both calculators are quite similar. 
+
+**Settings for both calculators:**
+
+* **Percentage Buttons:** Predefined contribution percentages, such as 90% or 100%, used for Great Building reward calculations. Each percentage can be removed using the **red X** button. Only the percentage your GB gives you cannot be removed.
+* **New Value:** Allows you to enter a custom percentage manually. Use the green **+** button to add it to the list above.
+* **Open Automatically:** Opens the GB Calculator automatically when you select a Great Building.
+* **Use current view for GBs of other players:** When ticked, the respecitve calculator will open when you open the GB of another player. It can only be ticked in one calculator.
+* **Save Button:** Saves and applies all selected settings.
+
+**Settings for the calculators for your own GB:**
+
+* **Save copy format per Great Building:** When enabled, the selected copy settings are saved separately for each Great Building. This option is disabled by default.
+* **Show Medals:** Displays medal rewards in the contribution overview.
+* **Show Blueprints:** Displays blueprint rewards in the contribution overview.
+* **Hide Custom input columns:** Hides the columns for external FP and individual arc bonus entry.
+* **Save Copy format per great building:** Will let you set an individual copy format for each building to share.
+* **Include initial FP in sum:** Will include your already contributed FP in the total.
+
+**Settings for the calculators for GBs of other players:**
+
+* **Save Donation Factor per Conversation:** When enabled, the default investment percentage for each conversation is set to the percentage last used in that conversation (thread).
+* **Play sounds when spots can be taken safely:** When enabled, a sound wil get player for save spots.
+
 
 
 
