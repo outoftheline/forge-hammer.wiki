@@ -35,7 +35,7 @@ You will then see the calculator:
 * **Others FP:** Total number of Forge Points that still need to be contributed by other players.
 * **Own FP:** Total number of Forge Points the building owner needs to contribute.
 * **Total FP:** Total Forge Points required to reach the selected level, including both owner and supporter contributions.
-* **Copy:** Allows you to copy contribution values and info to the clipboard for easy sharing in chat. You can select what and how to share it in the settings.
+* **Copy:** Allows you to copy contribution values and info to the clipboard for easy sharing in chat. You can select what and how to share it in the settings.You will see how it will look like right away in the header, right below Preview.
 
 <p align="center"><img width="294" height="331" alt="Bildschirmfoto 2026-07-29 um 12 08 19" src="https://github.com/user-attachments/assets/8e97e77f-644c-44b1-947a-8880702cfd53" /></p>
 
