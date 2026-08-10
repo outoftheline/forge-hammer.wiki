@@ -1,3 +1,11 @@
+## Contents
+
+- [Calculator for your own GB](#calculator-for-your-own-gb)
+- [Calculator for GBs of other players](#calculator-for-gbs-of-other-players)
+- [Settings](#settings)
+
+***
+
 There are two different calculators, but they are merged into one window, that changes depending which GB you are opening. 
 
 ## Calculator for your own GB
@@ -10,7 +18,7 @@ You will then see the calculator:
 <img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 56 49" src="https://github.com/user-attachments/assets/5eaefb1d-bdd2-4d14-9de9-90549b46afd9" />
 <img width="287" height="300" alt="Bildschirmfoto 2026-08-07 um 15 57 10" src="https://github.com/user-attachments/assets/3245083e-8297-4cca-a2ff-5ab76d1a73fa" /></p>
 
-<p align="center">You can select the details of the information you want to see in the table in the settings.</p>
+You can select the details of the information you want to see in the table in the [settings](#settings).
 
 ### Header
 * **Building**
@@ -51,7 +59,7 @@ When you open the GB of another player, the calculator for it will open. If this
 <p align="center"><img width="222" height="239" alt="SCR-20260810-plmq" src="https://github.com/user-attachments/assets/9b58e7cd-016e-40ca-8fee-f2dc81cae364" />
 <img width="223" height="241" alt="SCR-20260810-pmmx" src="https://github.com/user-attachments/assets/64828c36-9770-4924-989c-d931c9380369" /></p>
 
-<p align="center">You can select the details of the information you want to see in the table in the settings.</p>
+You can select the details of the information you want to see in the table in the [settings](#settings).
 
 ### Header
 
@@ -70,6 +78,12 @@ When you open the GB of another player, the calculator for it will open. If this
 * **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" />  Number of medals earned for the contribution, based on your Arc bonus.
 * Remainings FPs to level are displayed below the table
 
+## Settings
+
+<p align="center">
+<img width="224" height="236" alt="Bildschirmfoto 2026-08-10 um 19 33 01" src="https://github.com/user-attachments/assets/8974b16f-b5e5-402c-a959-d763146c6562" />
+<img width="218" height="236" alt="SCR-20260810-pmmx" src="https://github.com/user-attachments/assets/64828c36-9770-4924-989c-d931c9380369" /></p>
+The setting for both calculators are quite similar. 
 
 
 
