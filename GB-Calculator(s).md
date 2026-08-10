@@ -46,21 +46,29 @@ You will then see the calculator:
 
 ## Calculator for GBs of other players
 
-When you open the GB of another player you will get the calculator for it:
+When you open the GB of another player, the calculator for it will open. If this is not the case, open it manually in the menue.
 
-<img width="806" height="465" alt="SCR-20260729-lmdx" src="https://github.com/user-attachments/assets/5a42009e-1ae9-4a13-8362-99a50e472353" />
+<p align="center"><img width="222" height="239" alt="SCR-20260810-plmq" src="https://github.com/user-attachments/assets/9b58e7cd-016e-40ca-8fee-f2dc81cae364" />
+<img width="223" height="241" alt="SCR-20260810-pmmx" src="https://github.com/user-attachments/assets/64828c36-9770-4924-989c-d931c9380369" /></p>
 
+<p align="center">You can select the details of the information you want to see in the table in the settings.</p>
 
-You will see what to pay for the next level to take your spot. Again, clicking on the number will automatically fill the FP entry field for the GB. If there is a green number in the column Difference, this will be your bonus, because your Arc is giving you more FPs than the chosen %.
+### Header
 
-<img width="266" height="256" alt="Bildschirmfoto 2026-07-29 um 07 33 06" src="https://github.com/user-attachments/assets/9d417eaa-381e-4f1b-b01c-5fa6d5282478" />
+* **Building Name:** Displays the name of the Great Building.
+* **Current, next & Maximum Level:** Shows the building’s current level, the next and its maximum available level.
+* **Owner Information:** Shows the building owner, including a link to the player’s profile on foe.scoredb.io.
+* **Owner’s Guild:** Displays the guild the building owner belongs to.
+* **Investment Percentage Buttons:** Use these buttons to switch between predefined investment percentages. Current percentage ist highlighted. An entry field lets you to enter a custom investment percentage manually.
 
-If you see red numbers like in the screenshot above, the spot is not safe to take.
+### Table
 
-The settings for the calculator look quite similar like the one's for the calculator for your own GBs. Additionally you find a littel swap icon next to the settings icon, that lets you change the view to the calculator for your own GBs.
-
-
-<img width="192" height="229" alt="SCR-20260729-lnzo" src="https://github.com/user-attachments/assets/4a401c25-6996-496d-9a67-1c05ad0ac96b" />
+* **Positions:** Possible positions for the contributors, from P1 to P5.
+* **Required FPs:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 03 58" src="https://github.com/user-attachments/assets/931ff92d-c0ca-4131-b728-b28144a92ba1" /> Number of Forge Points required for the selected position, based on the chosen investment percentage.
+* **+/-:** Shows the profit or overpayment compared with your current Arc bonus.
+* **Blueprints:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 14 40" src="https://github.com/user-attachments/assets/9a052c10-4056-477f-868d-62eb2d5ed94c" /> Number of blueprints earned for the contribution, based on your Arc bonus.
+* **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" />  Number of medals earned for the contribution, based on your Arc bonus.
+* Remainings FPs to level are displayed below the table
 
 
 
