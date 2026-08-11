@@ -15,9 +15,9 @@ You open the list by clicking the menue icon for the building efficiency rating 
 * **Only Highlights** will show only your highlighted lines (highlight by clicking on a line, the name of the building will change the color to orange) and those found with search in the list.
 * **GBs** <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 06 27" src="https://github.com/user-attachments/assets/b36a987f-3789-4358-9180-7207f67b3f37" />: Will Include GBs in the List.
 * **Inventory** <img width="31" height="25" alt="Bildschirmfoto 2026-08-05 um 08 06 45" src="https://github.com/user-attachments/assets/5c6d9275-3d2c-4edc-bb8d-74b5b0bd9f39" />: Tick this to include the buildings that are in the inventory only. When you tick this, you also get a field to set a **Minimum Score** for those items and to include the ascended/limited buildings <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 07 02" src="https://github.com/user-attachments/assets/c952cb87-ba32-4d13-a12f-21c0b940cf76" />
-. The score for the buildings in the inventory will have the font color orange, and the Name written in italic. There is also a column with the inventory symbol on top, that will have a little checkmark, if you have more of it in the inventory. Hoovering over it will show you which items you own to build this building.
+. The score for the buildings in the inventory will have the font color orange, and the Name written in italic. There is also a column with the inventory symbol on top, that will show a number, if you have more of it in the inventory. Hovering the number will show you how you can build it.
 
-<img width="1282" height="579" alt="Bildschirmfoto 2026-08-09 um 12 50 47" src="https://github.com/user-attachments/assets/9ed17925-2852-485d-ae34-da211366ba50" />
+<img src="https://github.com/user-attachments/assets/0c5293e0-61c8-4e93-9834-edf93d382893" />
 
 
 * **Allies** <img width="25" height="25" alt="Bildschirmfoto 2026-08-05 um 08 07 32" src="https://github.com/user-attachments/assets/d8274f96-f898-473a-8e4a-d48fdb0d098c" />: Will include the boosts of the ally sitting in the building in the values.
@@ -25,17 +25,16 @@ You open the list by clicking the menue icon for the building efficiency rating 
 
 You can sort the list by any column by clicking on it.
 
+<img src="https://github.com/user-attachments/assets/23372d0f-7f20-4d6d-82ee-80d706bf08da" />
 
-<img src="https://github.com/user-attachments/assets/ef6d37ac-5520-4e1e-b07e-b6cb98906c62" />
-
-When you hoover with your mouse over a building you will see detailed information about it.  
+When you hover with your mouse over a building you will see detailed information about it.  
 
 <img src="https://github.com/user-attachments/assets/ca39b9a4-50b5-4413-b293-ca50f14e98d1" />
  
 
 * You can also add buildings to your list, you do not own, by selecting them in the list of all buildings, tht will open when you click the **Add Building** Button:
 
-<img src="https://github.com/user-attachments/assets/f75c23d1-68c2-4a5a-a5b1-ec47af7c6561" />
+<img src="https://github.com/user-attachments/assets/ded38c1d-e42e-4f80-808c-4ef21697b77d" />
 
 <img src="https://github.com/user-attachments/assets/520b780a-e747-4b42-8e2b-257c152d203d" />
 
