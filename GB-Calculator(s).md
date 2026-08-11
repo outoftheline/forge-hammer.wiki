@@ -2,6 +2,7 @@
 
 - [Calculator for your own GB](#calculator-for-your-own-gb)
   - [Interface Elements](#interface-elements)
+  - [Operation](#operation)
 - [Calculator for GBs of other players](#calculator-for-gbs-of-other-players)
   - [Interface Elements](#interface-elements-1)
 - [Settings](#settings)
@@ -69,7 +70,11 @@ As soon as you start investing Forge Points into your Great Building, the calcul
 
 <p align="center">
 <img width="222" height="318" alt="Bildschirmfoto 2026-08-11 um 15 36 21" src="https://github.com/user-attachments/assets/4f9ffd7c-e0a1-49b4-a45f-395361dedf1d" />
-<img width="222" height="318" alt="Bildschirmfoto 2026-08-11 um 15 36 47" src="https://github.com/user-attachments/assets/7c6469b3-6981-4fa0-8434-58434f4045b9" />
+<img width="222" height="318" alt="Bildschirmfoto 2026-08-11 um 15 36 47" src="https://github.com/user-attachments/assets/7c6469b3-6981-4fa0-8434-58434f4045b9" /></p>
+
+When this is done and all the required FP show up unter <img width="20" height="18" alt="Bildschirmfoto 2026-08-11 um 15 51 54" src="https://github.com/user-attachments/assets/4dbee174-dad0-47b3-ac99-c4504f59e390" /> in blue color, you can turn to enter the next value  and repeat waiting for the contribution of the other players. (Pictures 3 and 4) If you want, like shown in picture 5, enter your contribution for P4 an P5 at once. You will then see a red warning message, showing how much profit a sniper would get.
+
+<p align="center">
 <img width="223" height="303" alt="Bildschirmfoto 2026-08-11 um 07 53 00" src="https://github.com/user-attachments/assets/b86c11ad-6938-40ae-9442-19a3f4cb9b25" />
 <img width="226" height="303" alt="Bildschirmfoto 2026-08-11 um 08 40 33" src="https://github.com/user-attachments/assets/9be576c5-f024-4b60-85c0-e9efbeffd791" />
 <img width="223" height="276" alt="Bildschirmfoto 2026-08-11 um 08 42 00" src="https://github.com/user-attachments/assets/c664b7fb-1caa-4be0-b486-eb53d8e0a12c" /></p>
