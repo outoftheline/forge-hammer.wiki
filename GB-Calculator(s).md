@@ -59,6 +59,23 @@ You can select the details of the information you want to see in the table in th
 
 <p align="center"><img width="925" height="466" alt="SCR-20260727-pdrv" src="https://github.com/user-attachments/assets/643a3779-29f9-4f87-88e9-39d8a4f6ce11" /></p>
 
+### Operation
+
+As soon as you start investing Forge Points into your Great Building, the calculator will detect the contribution automatically (Picture 1). Contributed FPs are shown under
+<img width="20" height="18" alt="Bildschirmfoto 2026-08-11 um 15 51 54" src="https://github.com/user-attachments/assets/4dbee174-dad0-47b3-ac99-c4504f59e390" />
+ . Continue adding Forge Points until the value under FPs 
+<img width="23" height="18" alt="Bildschirmfoto 2026-08-11 um 15 51 37" src="https://github.com/user-attachments/assets/dbaa0cba-c04c-4a04-bdb6-0f8557698cde" />
+ in the first row reaches 0. Once the required owner contribution has been completed, P1 and P2 are secure and can be filled by other players (Picture 2).
+
+<p align="center">
+<img width="222" height="318" alt="Bildschirmfoto 2026-08-11 um 15 36 21" src="https://github.com/user-attachments/assets/4f9ffd7c-e0a1-49b4-a45f-395361dedf1d" />
+<img width="222" height="318" alt="Bildschirmfoto 2026-08-11 um 15 36 47" src="https://github.com/user-attachments/assets/7c6469b3-6981-4fa0-8434-58434f4045b9" />
+<img width="223" height="303" alt="Bildschirmfoto 2026-08-11 um 07 53 00" src="https://github.com/user-attachments/assets/b86c11ad-6938-40ae-9442-19a3f4cb9b25" />
+<img width="226" height="303" alt="Bildschirmfoto 2026-08-11 um 08 40 33" src="https://github.com/user-attachments/assets/9be576c5-f024-4b60-85c0-e9efbeffd791" />
+<img width="223" height="276" alt="Bildschirmfoto 2026-08-11 um 08 42 00" src="https://github.com/user-attachments/assets/c664b7fb-1caa-4be0-b486-eb53d8e0a12c" /></p>
+
+
+
 ## Calculator for GBs of other players
 
 When you open the GB of another player, the calculator for it will open. If this is not the case, open it manually in the menue.
