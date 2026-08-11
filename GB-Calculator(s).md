@@ -85,7 +85,9 @@ You can select the details of the information you want to see in the table in th
 * **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" />  Number of medals earned for the contribution, based on your Arc bonus.
 * Remainings FPs to level are displayed below the table
 
-### Settings
+## Settings
+
+### Table Content
 
 <p align="center">
 <img width="224" height="236" alt="Bildschirmfoto 2026-08-10 um 19 33 01" src="https://github.com/user-attachments/assets/8974b16f-b5e5-402c-a959-d763146c6562" />
@@ -112,6 +114,10 @@ You can select the details of the information you want to see in the table in th
 
 * **Save Donation Factor per Conversation:** When enabled, the default investment percentage for each conversation is set to the percentage last used in that conversation (thread).
 * **Play sounds when spots can be taken safely:** When enabled, a sound wil get player for save spots.
+
+### Copy Format
+
+
 
 
 
