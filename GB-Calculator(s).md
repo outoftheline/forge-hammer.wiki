@@ -1,11 +1,13 @@
 ## Contents
 
 - [Calculator for your own GB](#calculator-for-your-own-gb)
-    - [Interface Elements](#Interface-Elements)
+  - [Interface Elements](#interface-elements)
 - [Calculator for GBs of other players](#calculator-for-gbs-of-other-players)
-    - [Interface Elements](#Interface-Elements-1)
+  - [Interface Elements](#interface-elements-1)
 - [Settings](#settings)
-
+  - [Table Content](#table-content)
+  - [Copy Format](#copy-format)
+ 
 ***
 
 There are two different calculators, but they are merged into one window, that changes depending which GB you are opening. 
@@ -117,7 +119,28 @@ You can select the details of the information you want to see in the table in th
 
 ### Copy Format
 
+<p align="center"><img width="229" height="323" alt="SCR-20260807-qhhc" src="https://github.com/user-attachments/assets/60b7e0f6-c159-4d55-8482-833e4d2d81aa" /></p>
 
+* **Preview:** Shows how the copied message will look with the selected settings.
+* **Player:** Name of the Great Building owner. The name can be shortened if needed.
+* **Building:** Name of the Great Building. This can be edited, for example by shortening "Arctic Orangery" to "AO".
+* **Included Data:** Select which information should be included in the copied message:
+  * **Player Name:** Includes the name of the GB owner.
+  * **GB Name:** Includes the name of the Great Building.
+  * **Level:** Includes the current and target level.
+  * **Forge Points:** Includes the required FP contribution for each selected position.
+  * **Descending:** Changes the order of the positions between P1→P5 and P5→P1.
+  * **Level Up:** Adds a request to level the Great Building.
+  * **Owner's Contribution:** Includes the owner's contribution amount.
+  * **P(xx):** Adds "P" before the position number.
+  * **Danger:** Adds the configured prefix or suffix to the copied text.
+* **Places:** Select which positions should be included:
+  * **P1–P5:** Select individual positions manually.
+  * **All:** Selects all positions from P1 to P5, regardless of their current status.
+  * **Auto:** Selects only positions that are secure and currently unoccupied.
+  * **Auto + Not Locked:** Selects all unoccupied positions, including those that are not yet secure.
+* **Copy Values:** Copies the generated text to the clipboard for sharing in chat.
+* **Note:** Allows you to collect entries from multiple Great Buildings and copy them together as one message.
 
 
 
