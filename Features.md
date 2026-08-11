@@ -17,7 +17,7 @@ Change the ingame music to other eras or features
 Find the best buildings for double collections
 
 ## <img width="35" height="35" alt="buildings-icon" src="https://github.com/user-attachments/assets/1b3b8379-fe29-4fda-8f8a-257dcaeac0cc" /> [Building Efficiency Rating](https://github.com/outoftheline/forge-hammer/wiki/Building-Efficiency-Rating)
-All buildings in your city and inventory ranked by a customizable system
+The most powerful tool of them all: Rank any building from your city and inventory - or add buildings you don't have yet - by a customizable system. It even shows you how to build items from your inventory.
 
 ## <img width="35" height="35" alt="castle-icon" src="https://github.com/user-attachments/assets/78adc314-7de6-436e-bb32-9a967a3f7f06" /> [Castle System](https://github.com/outoftheline/forge-hammer/wiki/Castle-System-Tracker)
 Track castle points you can make per day
