@@ -72,7 +72,7 @@ As soon as you start investing Forge Points into your Great Building, the calcul
 <img width="222" height="318" alt="Bildschirmfoto 2026-08-11 um 15 36 21" src="https://github.com/user-attachments/assets/4f9ffd7c-e0a1-49b4-a45f-395361dedf1d" />
 <img width="222" height="318" alt="Bildschirmfoto 2026-08-11 um 15 36 47" src="https://github.com/user-attachments/assets/7c6469b3-6981-4fa0-8434-58434f4045b9" /></p>
 
-When this is done and all the required FP show up unter <img width="20" height="18" alt="Bildschirmfoto 2026-08-11 um 15 51 54" src="https://github.com/user-attachments/assets/4dbee174-dad0-47b3-ac99-c4504f59e390" /> in blue color, you can enter the next value  and wait again for the contribution of the other players. (Pictures 3 and 4) If you want, like shown in picture 5, enter your contribution for P4 an P5 at once. You will then see a red warning message, showing how much profit a sniper would get.
+When this is done and all the required FP show up unter <img width="20" height="18" alt="Bildschirmfoto 2026-08-11 um 15 51 54" src="https://github.com/user-attachments/assets/4dbee174-dad0-47b3-ac99-c4504f59e390" /> in blue color, you can enter the next value  and wait again for the contribution of the other players. (Pictures 3 and 4) If you want, like shown in picture 5, enter your contribution for P4 an P5 at once. You will then see a red warning message, showing how much profit a [sniper](https://github.com/outoftheline/forge-hammer/wiki/Glossary#sniper)would get.
 
 <p align="center">
 <img width="223" height="303" alt="Bildschirmfoto 2026-08-11 um 07 53 00" src="https://github.com/user-attachments/assets/b86c11ad-6938-40ae-9442-19a3f4cb9b25" />
