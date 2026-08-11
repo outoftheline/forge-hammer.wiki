@@ -1,7 +1,9 @@
 ## Contents
 
 - [Calculator for your own GB](#calculator-for-your-own-gb)
+    - [Interface Elements](#Interface-Elements)
 - [Calculator for GBs of other players](#calculator-for-gbs-of-other-players)
+    - [Interface Elements](#Interface-Elements-1)
 - [Settings](#settings)
 
 ***
@@ -20,13 +22,16 @@ You will then see the calculator:
 
 You can select the details of the information you want to see in the table in the [settings](#settings).
 
-### Header
+### Interface Elements
+
+**Header**
+
 * **Building**
 * **Owner information**: Displays your avatar, including a link to the player's profile on [foe.scoredb.io](https://foe.scoredb.io/).
 * **Current & target level**: Shows the building's current and target level. Use the arrow controls to preview future levels.
 * **Reward percentage buttons**: Use these buttons to switch between the available reward percentage settings.
 
-### Table
+**Table**
 
 * **Sequence:** Shows the order in which contributions was made.
 * **FPs:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 03 58" src="https://github.com/user-attachments/assets/931ff92d-c0ca-4131-b728-b28144a92ba1" /> Number of Forge Points required for the contribution.You see both your FPs you have to contribute (green) for the next levels and the amount of FPs the others have to contribute (yellow). If you double click on the number you have to contribute, it will get entered in the FP input field of the GB automatically.
@@ -36,7 +41,7 @@ You can select the details of the information you want to see in the table in th
 * **Ext:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 25" src="https://github.com/user-attachments/assets/d566aa47-3c23-4647-b6fb-d843ebc7bbc4" /> Detects positions filled by external contributors and adjusts the sequence accordingly. Can also be filled with a value of your choice
 * **Arc:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 36" src="https://github.com/user-attachments/assets/2bc0c991-a38b-4b42-8d8a-0cc943471309" /> Arc bonus percentage used for each position. The value can be edited individually.
 
-### Footer
+**Footer**
 
 * **Existing Payments – Secure:** Existing contributions from other players are assigned to the appropriate positions and secured automatically. This is the default setting.
 * **Existing Payments – Trust:** Assumes that existing contributors will not overtake each other or be overtaken by new contributors. Use this option with caution.
@@ -61,7 +66,9 @@ When you open the GB of another player, the calculator for it will open. If this
 
 You can select the details of the information you want to see in the table in the [settings](#settings).
 
-### Header
+### Interface Elements
+
+**Header**
 
 * **Building Name:** Displays the name of the Great Building.
 * **Current, next & Maximum Level:** Shows the building’s current level, the next and its maximum available level.
@@ -69,7 +76,7 @@ You can select the details of the information you want to see in the table in th
 * **Owner’s Guild:** Displays the guild the building owner belongs to.
 * **Investment Percentage Buttons:** Use these buttons to switch between predefined investment percentages. Current percentage ist highlighted. An entry field lets you to enter a custom investment percentage manually.
 
-### Table
+**Table**
 
 * **Positions:** Possible positions for the contributors, from P1 to P5.
 * **Required FPs:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 03 58" src="https://github.com/user-attachments/assets/931ff92d-c0ca-4131-b728-b28144a92ba1" /> Number of Forge Points required for the selected position, based on the chosen investment percentage.
@@ -78,7 +85,7 @@ You can select the details of the information you want to see in the table in th
 * **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" />  Number of medals earned for the contribution, based on your Arc bonus.
 * Remainings FPs to level are displayed below the table
 
-## Settings
+### Settings
 
 <p align="center">
 <img width="224" height="236" alt="Bildschirmfoto 2026-08-10 um 19 33 01" src="https://github.com/user-attachments/assets/8974b16f-b5e5-402c-a959-d763146c6562" />
