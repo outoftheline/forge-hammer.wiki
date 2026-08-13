@@ -79,7 +79,7 @@ When this is done and all the required FP show up unter <img width="20" height="
 <img width="226" height="303" alt="Bildschirmfoto 2026-08-11 um 08 40 33" src="https://github.com/user-attachments/assets/9be576c5-f024-4b60-85c0-e9efbeffd791" />
 <img width="223" height="276" alt="Bildschirmfoto 2026-08-11 um 08 42 00" src="https://github.com/user-attachments/assets/c664b7fb-1caa-4be0-b486-eb53d8e0a12c" /></p>
 
-Donators can contribute to much or or not enough to your GB, this will be shown with colorcodes: REd indicates that FP are  missing for the position, green that there was overpayment happening. If a contributor overpays, or if the Great Building is in the push zone where little or no owner contribution is needed to secure positions, some contributor spots may remain vulnerable.
+Donators can contribute to much or or not enough to your GB, this will be shown with colorcodes: Red indicates that FP are  missing for the position, green that there was overpayment happening. If a contributor overpays, or if the Great Building is in the push zone where little or no owner contribution is needed to secure positions, some contributor spots may remain vulnerable.
 A sniper may be able to take over such a position by investing fewer Forge Points than the normal contribution amount while still making the position secure
 
 <p align="center">
