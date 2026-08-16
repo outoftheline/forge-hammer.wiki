@@ -42,7 +42,7 @@ You can select the details of the information you want to see in the table in th
 * **FPs:** <img width="23" height="18" alt="FP-mini" src="https://github.com/user-attachments/assets/fb559945-e1ca-4a6e-b160-edb7f6f761e6" /> Number of Forge Points required for the contribution.You see both your FPs you have to contribute (green) for the next levels and the amount of FPs the others have to contribute (yellow). If you double click on the number you have to contribute, it will get entered in the FP input field of the GB automatically.
 * **Done:** <img width="20" height="18" alt="ok-green" src="https://github.com/user-attachments/assets/7e19b5e2-e7a4-49d3-9124-6d49324dcba6" /> Amount of Forge Points already contributed. Numbers in brackets show FP that either are too much (green) or not enough (red) for the expected amount of the Arc%.
 * **Blueprints:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 14 40" src="https://github.com/user-attachments/assets/9a052c10-4056-477f-868d-62eb2d5ed94c" /> Number of blueprints received for the contribution, based on the current Arc bonus.
-* **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" /> Number of medals received for the contribution, based on the current Arc bonus.
+* **Medals:** <img width="15" height="18" alt="Bildschirmfoto 2026-08-16 um 15 30 06" src="https://github.com/user-attachments/assets/5ba35946-0524-4e81-b3f9-a4b023b5650c" /> Number of medals received for the contribution, based on the current Arc bonus.
 * **Ext:** <img width="23" height="18" alt="FP-mini" src="https://github.com/user-attachments/assets/fb559945-e1ca-4a6e-b160-edb7f6f761e6" /> Detects positions filled by external contributors and adjusts the sequence accordingly. Can also be filled with a value of your choice
 * **Arc:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 36" src="https://github.com/user-attachments/assets/2bc0c991-a38b-4b42-8d8a-0cc943471309" /> Arc bonus percentage used for each position. The value can be edited individually.
 
@@ -140,7 +140,9 @@ The sticky note will open, when you want to work on multiple GBs from a list. As
 
 <p align="center"><img width="600" height="175" alt="SCR-20260816-nlmq" src="https://github.com/user-attachments/assets/192648cb-6650-4453-a076-8d39786c9e7e" /></p>
 
-<p align="center"><img width="175" height="72" alt="SCR-20260816-nlxu" src="https://github.com/user-attachments/assets/70f4a58c-acfd-49b2-963b-de6887065787" /><img width="175" height="71" alt="Bildschirmfoto 2026-08-16 um 15 13 02" src="https://github.com/user-attachments/assets/75ba7caf-626a-4201-8f9d-96b3b8789b05" /><img width="170" height="80" alt="Bildschirmfoto 2026-08-16 um 15 13 59" src="https://github.com/user-attachments/assets/a7cc4e0c-941e-4dec-a378-15fc83dfc7b2" /></p>
+<p align="center"><img width="175" height="71" alt="SCR-20260816-nlxu" src="https://github.com/user-attachments/assets/70f4a58c-acfd-49b2-963b-de6887065787" />
+<img width="175" height="71" alt="Bildschirmfoto 2026-08-16 um 15 13 02" src="https://github.com/user-attachments/assets/4e0ad3e4-f74d-4b5e-8472-be543b99e213" />
+<img width="170" height="80" alt="Bildschirmfoto 2026-08-16 um 15 13 59" src="https://github.com/user-attachments/assets/a7cc4e0c-941e-4dec-a378-15fc83dfc7b2" /></p>
 
 ## Settings
 
