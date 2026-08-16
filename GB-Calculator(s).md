@@ -6,6 +6,7 @@
 - [Calculator for GBs of other players](#calculator-for-gbs-of-other-players)
   - [Interface Elements](#interface-elements-1)
   - [Operation](#operation-1)
+  - [Sticky Note](#Sticky-Note)
 - [Settings](#settings)
   - [Table Content](#table-content)
   - [Copy Format](#copy-format)
@@ -129,10 +130,17 @@ The FP values in the supporter table are color-coded to indicate whether a posit
 <p align="center"><img width="264" height="233" alt="Bildschirmfoto 2026-08-16 um 14 56 38" src="https://github.com/user-attachments/assets/6dcadb0c-52fa-4dcd-8c0c-da288d36fc99" />
 <img width="265" height="233" alt="Bildschirmfoto 2026-08-16 um 14 57 29" src="https://github.com/user-attachments/assets/31d1f701-d349-45f5-9c36-0f0cf702e5d8" /></p0>
 
-This is what you are going to see, if you did not put enough FP in. You see what you entered and the full amount in brackets.nThe tooltip tells you how man FPs are missing.
+This is what you are going to see, if you did not put enough FP in. You see what you entered and the full amount in brackets. The tooltip tells you how man FPs are missing.
 
 <p align="center"><img width="258" height="234" alt="Bildschirmfoto 2026-08-16 um 15 04 24" src="https://github.com/user-attachments/assets/c62bd975-dfa1-4ad3-af66-e6d2c4b30140" /></p0>
 
+### Sticky Note
+
+The sticky note will open, when you want to work on multiple GBs from a list, as soon, as you open the first GB.it will offer you a list of all GBS you should add FPs to. You can click the lines away one by one
+
+<p align="center"><img width="600" height="175" alt="SCR-20260816-nlmq" src="https://github.com/user-attachments/assets/192648cb-6650-4453-a076-8d39786c9e7e" />
+
+<img width="175" height="72" alt="SCR-20260816-nlxu" src="https://github.com/user-attachments/assets/70f4a58c-acfd-49b2-963b-de6887065787" /><img width="175" height="71" alt="Bildschirmfoto 2026-08-16 um 15 13 02" src="https://github.com/user-attachments/assets/75ba7caf-626a-4201-8f9d-96b3b8789b05" /><img width="170" height="80" alt="Bildschirmfoto 2026-08-16 um 15 13 59" src="https://github.com/user-attachments/assets/a7cc4e0c-941e-4dec-a378-15fc83dfc7b2" /></p>
 
 ## Settings
 
