@@ -136,11 +136,11 @@ This is what you are going to see, if you did not put enough FP in. You see what
 
 ### Sticky Note
 
-The sticky note will open, when you want to work on multiple GBs from a list, as soon, as you open the first GB.it will offer you a list of all GBS you should add FPs to. You can click the lines away one by one
+The sticky note will open, when you want to work on multiple GBs from a list. As soon, as you open the first GB,it will show you a list of all GBs you should add FPs to. You can click the lines away one by one.
 
-<p align="center"><img width="600" height="175" alt="SCR-20260816-nlmq" src="https://github.com/user-attachments/assets/192648cb-6650-4453-a076-8d39786c9e7e" />
+<p align="center"><img width="600" height="175" alt="SCR-20260816-nlmq" src="https://github.com/user-attachments/assets/192648cb-6650-4453-a076-8d39786c9e7e" /></p>
 
-<img width="175" height="72" alt="SCR-20260816-nlxu" src="https://github.com/user-attachments/assets/70f4a58c-acfd-49b2-963b-de6887065787" /><img width="175" height="71" alt="Bildschirmfoto 2026-08-16 um 15 13 02" src="https://github.com/user-attachments/assets/75ba7caf-626a-4201-8f9d-96b3b8789b05" /><img width="170" height="80" alt="Bildschirmfoto 2026-08-16 um 15 13 59" src="https://github.com/user-attachments/assets/a7cc4e0c-941e-4dec-a378-15fc83dfc7b2" /></p>
+<p align="center"><img width="175" height="72" alt="SCR-20260816-nlxu" src="https://github.com/user-attachments/assets/70f4a58c-acfd-49b2-963b-de6887065787" /><img width="175" height="71" alt="Bildschirmfoto 2026-08-16 um 15 13 02" src="https://github.com/user-attachments/assets/75ba7caf-626a-4201-8f9d-96b3b8789b05" /><img width="170" height="80" alt="Bildschirmfoto 2026-08-16 um 15 13 59" src="https://github.com/user-attachments/assets/a7cc4e0c-941e-4dec-a378-15fc83dfc7b2" /></p>
 
 ## Settings
 
