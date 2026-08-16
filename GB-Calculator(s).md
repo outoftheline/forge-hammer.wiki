@@ -41,10 +41,10 @@ You can select the details of the information you want to see in the table in th
 * **Sequence:** Shows the order in which contributions was made.
 * **FPs:** <img width="23" height="18" alt="FP-mini" src="https://github.com/user-attachments/assets/fb559945-e1ca-4a6e-b160-edb7f6f761e6" /> Number of Forge Points required for the contribution.You see both your FPs you have to contribute (green) for the next levels and the amount of FPs the others have to contribute (yellow). If you double click on the number you have to contribute, it will get entered in the FP input field of the GB automatically.
 * **Done:** <img width="20" height="18" alt="ok-green" src="https://github.com/user-attachments/assets/7e19b5e2-e7a4-49d3-9124-6d49324dcba6" /> Amount of Forge Points already contributed. Numbers in brackets show FP that either are too much (green) or not enough (red) for the expected amount of the Arc%.
-* **Blueprints:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 14 40" src="https://github.com/user-attachments/assets/9a052c10-4056-477f-868d-62eb2d5ed94c" /> Number of blueprints received for the contribution, based on the current Arc bonus.
+* **Blueprints:** <img width="23" height="20" alt="blueprint" src="https://github.com/user-attachments/assets/e2a20a3e-a58d-4670-8768-74abcba97189" /> Number of blueprints received for the contribution, based on the current Arc bonus.
 * **Medals:** <img width="15" height="18" alt="Bildschirmfoto 2026-08-16 um 15 30 06" src="https://github.com/user-attachments/assets/5ba35946-0524-4e81-b3f9-a4b023b5650c" /> Number of medals received for the contribution, based on the current Arc bonus.
 * **Ext:** <img width="23" height="18" alt="FP-mini" src="https://github.com/user-attachments/assets/fb559945-e1ca-4a6e-b160-edb7f6f761e6" /> Detects positions filled by external contributors and adjusts the sequence accordingly. Can also be filled with a value of your choice
-* **Arc:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 36" src="https://github.com/user-attachments/assets/2bc0c991-a38b-4b42-8d8a-0cc943471309" /> Arc bonus percentage used for each position. The value can be edited individually.
+* **Arc:** <img width="22" height="20" alt="arc_bonus" src="https://github.com/user-attachments/assets/c30c35a1-6a84-4c18-8b3e-8ebaf07470bf" /> Arc bonus percentage used for each position. The value can be edited individually.
 
 **Footer**
 
