@@ -5,6 +5,7 @@
   - [Operation](#operation)
 - [Calculator for GBs of other players](#calculator-for-gbs-of-other-players)
   - [Interface Elements](#interface-elements-1)
+  - [Operation](#operation-1)
 - [Settings](#settings)
   - [Table Content](#table-content)
   - [Copy Format](#copy-format)
@@ -37,8 +38,8 @@ You can select the details of the information you want to see in the table in th
 **Table**
 
 * **Sequence:** Shows the order in which contributions was made.
-* **FPs:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 03 58" src="https://github.com/user-attachments/assets/931ff92d-c0ca-4131-b728-b28144a92ba1" /> Number of Forge Points required for the contribution.You see both your FPs you have to contribute (green) for the next levels and the amount of FPs the others have to contribute (yellow). If you double click on the number you have to contribute, it will get entered in the FP input field of the GB automatically.
-* **Done:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 08" src="https://github.com/user-attachments/assets/52bdfc58-744b-44e9-8589-cee9070fd6ee" /> Amount of Forge Points already contributed. Numbers in brackets show FP that either are too much (green) or not enough (red) for the expected amount of the Arc%.
+* **FPs:** <img width="23" height="18" alt="FP-mini" src="https://github.com/user-attachments/assets/fb559945-e1ca-4a6e-b160-edb7f6f761e6" /> Number of Forge Points required for the contribution.You see both your FPs you have to contribute (green) for the next levels and the amount of FPs the others have to contribute (yellow). If you double click on the number you have to contribute, it will get entered in the FP input field of the GB automatically.
+* **Done:** <img width="20" height="18" alt="ok-green" src="https://github.com/user-attachments/assets/7e19b5e2-e7a4-49d3-9124-6d49324dcba6" /> Amount of Forge Points already contributed. Numbers in brackets show FP that either are too much (green) or not enough (red) for the expected amount of the Arc%.
 * **Blueprints:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 14 40" src="https://github.com/user-attachments/assets/9a052c10-4056-477f-868d-62eb2d5ed94c" /> Number of blueprints received for the contribution, based on the current Arc bonus.
 * **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" /> Number of medals received for the contribution, based on the current Arc bonus.
 * **Ext:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 25" src="https://github.com/user-attachments/assets/d566aa47-3c23-4647-b6fb-d843ebc7bbc4" /> Detects positions filled by external contributors and adjusts the sequence accordingly. Can also be filled with a value of your choice
@@ -114,6 +115,24 @@ You can select the details of the information you want to see in the table in th
 * **Blueprints:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 14 40" src="https://github.com/user-attachments/assets/9a052c10-4056-477f-868d-62eb2d5ed94c" /> Number of blueprints earned for the contribution, based on your Arc bonus.
 * **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" />  Number of medals earned for the contribution, based on your Arc bonus.
 * Remainings FPs to level are displayed below the table
+
+### Operation
+
+The FP values in the supporter table are color-coded to indicate whether a position is safe to invest in.
+**Green** indicates a secure contribution spot. Once the required Forge Points are invested, the position cannot be overtaken by another contributor. As soon as you took the spot, the background will switch from green to blue.
+
+<p align="center"><img width="223" height="236" alt="Bildschirmfoto 2026-08-14 um 23 31 46" src="https://github.com/user-attachments/assets/df14feae-83d4-411c-a57b-c614d74f7a06" />
+<img width="223" height="236" alt="Bildschirmfoto 2026-08-14 um 23 32 04" src="https://github.com/user-attachments/assets/c586e8c1-a493-44dd-b363-cee41408e6b7" /></p>
+
+**Red** indicates an unsecured contribution spot. The position can still be overtaken, and the red value shows how many additional Forge Points are needed to make it secure.
+
+<p align="center"><img width="264" height="233" alt="Bildschirmfoto 2026-08-16 um 14 56 38" src="https://github.com/user-attachments/assets/6dcadb0c-52fa-4dcd-8c0c-da288d36fc99" />
+<img width="265" height="233" alt="Bildschirmfoto 2026-08-16 um 14 57 29" src="https://github.com/user-attachments/assets/31d1f701-d349-45f5-9c36-0f0cf702e5d8" /></p0>
+
+This is what you are going to see, if you did not put enough FP in. You see what you entered and the full amount in brackets.nThe tooltip tells you how man FPs are missing.
+
+<p align="center"><img width="258" height="234" alt="Bildschirmfoto 2026-08-16 um 15 04 24" src="https://github.com/user-attachments/assets/c62bd975-dfa1-4ad3-af66-e6d2c4b30140" /></p0>
+
 
 ## Settings
 
