@@ -15,6 +15,8 @@
 
 There are two different calculators, but they are merged into one window, that changes depending which GB you are opening. 
 
+**Note: Both Calulators will copy values that you double click in the calculator into the GB entry field!**
+
 ## Calculator for your own GB
 
 When you open one of your GBs, the calculator should open automatically, if not, just click on the menue item for it.
