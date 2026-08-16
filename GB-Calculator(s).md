@@ -43,7 +43,7 @@ You can select the details of the information you want to see in the table in th
 * **Done:** <img width="20" height="18" alt="ok-green" src="https://github.com/user-attachments/assets/7e19b5e2-e7a4-49d3-9124-6d49324dcba6" /> Amount of Forge Points already contributed. Numbers in brackets show FP that either are too much (green) or not enough (red) for the expected amount of the Arc%.
 * **Blueprints:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 14 40" src="https://github.com/user-attachments/assets/9a052c10-4056-477f-868d-62eb2d5ed94c" /> Number of blueprints received for the contribution, based on the current Arc bonus.
 * **Medals:** <img width="19" height="20" alt="Bildschirmfoto 2026-08-09 um 15 15 01" src="https://github.com/user-attachments/assets/3c56e42a-0b5a-4534-b60d-45ef3beeb29e" /> Number of medals received for the contribution, based on the current Arc bonus.
-* **Ext:** <img width="23" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 25" src="https://github.com/user-attachments/assets/d566aa47-3c23-4647-b6fb-d843ebc7bbc4" /> Detects positions filled by external contributors and adjusts the sequence accordingly. Can also be filled with a value of your choice
+* **Ext:** <img width="23" height="18" alt="FP-mini" src="https://github.com/user-attachments/assets/fb559945-e1ca-4a6e-b160-edb7f6f761e6" /> Detects positions filled by external contributors and adjusts the sequence accordingly. Can also be filled with a value of your choice
 * **Arc:** <img width="20" height="20" alt="Bildschirmfoto 2026-08-09 um 15 04 36" src="https://github.com/user-attachments/assets/2bc0c991-a38b-4b42-8d8a-0cc943471309" /> Arc bonus percentage used for each position. The value can be edited individually.
 
 **Footer**
