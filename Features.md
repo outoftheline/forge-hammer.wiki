@@ -33,8 +33,10 @@ Set up sending messages to your Discord server. Either create your own or create
 
 ## <img width="35" height="35" alt="FP-Invest-icons" src="https://github.com/user-attachments/assets/183f0700-f6b7-4ebd-8883-d1e261b97e7c" /> [FP Investments](https://github.com/outoftheline/forge-hammer/wiki/FP-Investments)
 Summary of all Forge Points currently invested in other players Great Buildings
-## FP Collector
-Any Forge Points you gain on top of your city collection
+
+## <img width="35" height="35" alt="fp-icon" src="https://github.com/user-attachments/assets/f05c1b63-7422-46f2-90a0-24baef99527c" /> FP Collector
+Any Forge Points you gain on top of your city collection from buildings
+
 ## GBG
 Display current and upcoming provinces
 ## GB Investment
