@@ -55,7 +55,7 @@ Lists all incidents currently available and where to find them.
 ## Info Box
 Displays various actions that happen while you play, such as messages and GBG actions
 
-## <img width="35" height="35" alt="markt-icon" src="https://github.com/user-attachments/assets/901f00ca-9c18-468d-be04-2427a8c1cf4b" /> Market Filter
+## <img width="35" height="35" alt="markt-icon" src="https://github.com/user-attachments/assets/901f00ca-9c18-468d-be04-2427a8c1cf4b" /> [Market Filter](https://github.com/outoftheline/forge-hammer/wiki/Market-Filter)
 See all market offers and look for deals
 
 ## <img width="35" height="35" alt="polivation-icon" src="https://github.com/user-attachments/assets/4d4bb278-e561-4471-a2e3-f3a8436a98fb" /> [Motivate/Polish Tracker](https://github.com/outoftheline/forge-hammer/wiki/Motivate-&-Polish-Tracker)
