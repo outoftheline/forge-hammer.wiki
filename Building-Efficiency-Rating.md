@@ -49,12 +49,15 @@ When you hover with your mouse over a building you will see detailed information
 
 The efficiency score is calculated by comparing each building's actual output against your expected daily value per tile.
 
-Score = (Output ÷ Expected value) ÷ (Tiles + 1 where road is required) × 100
+`Score = (Output ÷ Expected value) ÷ (Tiles + 1 where road is required*) × 100`
+
 (e.g., 20 FP ÷ 10 FP expected ÷ 2 tiles = 1 × 100 = Score: 100)
 
-You will want to ask yourself two questions:
-- *Is this important to me?* If **no**, do not evaluate it: Either uncheck it or put a `0` if you want to see it in the rating table for reference
-- *What is a good enough per-tile output?* You will see the per-tile value of the best buildings in your city when you hover the input field to get a feeling of the values. If you care a lot about Forge Points, a good enough value would be lower than the best buildings, because you'll want to collect many. You can always switch back to the rating table, activate the value/tile view, sort the table by the column you want to find a good value for and choose a number of a good building as your baseline.
+_*) Buildings with only 1 tile will have 0.5 added for road requirements_
+
+### Ask yourself two questions when chosing values:
+- *Is this important to me?* If **no**, do not evaluate it: Either uncheck it or put a `0` if you want to see it in the rating table for reference (e.g. population requirements)
+- *What is a good enough per-tile output?* You will see the per-tile value of the best buildings in your city when you hover the input to get a feeling of them. If you care a lot about Forge Points, a good enough value would be lower than the best buildings, because you'll want to collect many. You can always switch back to the rating table, activate the value/tile view, sort the table by the column you want to find a good value for and choose a number of a building as your baseline.
 
 <img src="https://github.com/user-attachments/assets/bfb42301-26c5-4364-a98b-bf6068670ef2" />
 
