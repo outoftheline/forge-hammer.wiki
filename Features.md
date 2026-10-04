@@ -4,7 +4,7 @@ Most features can be accessed by a button in the [menu](https://github.com/outof
 
 Calculate how much you have to invest in your own Great Buildings (GBs) and spend in other players GBs
 
-## <img width="35" height="35" alt="alerts-icon" src="https://github.com/user-attachments/assets/d511a338-8203-4bb1-a2bd-78ea58c2409c" /> [Alerts](https://github.com/outoftheline/forge-hammer/wiki/Alerts)
+## <img width="35" height="35" alt="alerts-icon" src="https://github.com/user-attachments/assets/d511a338-8203-4bb1-a2bd-78ea58c2409c" /> [Notifications](https://github.com/outoftheline/forge-hammer/wiki/Alerts)
 Set up custom notifications. The module is also used for Guild Battlegrounds and the Idle Game Event
 
 ## <img width="35" height="35" alt="allies-icon" src="https://github.com/user-attachments/assets/954a4969-11b2-4085-ae69-b3ec31f3dd7b" /> [Allies](https://github.com/outoftheline/forge-hammer/wiki/Allies)
