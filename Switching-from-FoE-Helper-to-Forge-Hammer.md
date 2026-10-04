@@ -1,7 +1,8 @@
 You cannot run both at the same time, so you need to choose which one you want. 
 
 ## Read this before considering Forge Hammer
-- 🏗️  City Planning: We added an offline city planner, but it doesn't have as much functionality as the FoE Helper one right now
+- 🏗️  City Planning: We added an offline city planner, but it doesn't the same functionality as the FoE Helper one
+- ⬇️ Building Highlighting: This was added after we went our own ways and we will not add this, as it piggybacks directly onto the games code. We feel like that takes it too far. Everything we do only listens to what the game sends to your browser anyways.
 - 🦊 If you use Windows 8 or less and want to use Firefox, we have bad news: Mozilla updated their requirements for (new) extensions - that means Forge Hammer cannot be installed on Firefox versions below 140.0
 - 📔 If you use the Notes, you need to save your data manually before switching to Forge Hammer, because notes are stored on the FoE Helper website. We added a Notes / To Do module, but it does not have the same functionality as the FoE Helper one and also will not save your data across multiple devices
 
